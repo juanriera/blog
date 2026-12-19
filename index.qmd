@@ -1,6 +1,8 @@
 ---
 title: ""
+description: "Tecnología quesera y análisis de datos: libros, hojas de cálculo y notas de Juan Riera."
 image: imagenes/talamera/talamera-5.png
+image-alt: "Interior de una cabaña de piedra con quesos y útiles de cocina sobre baldas de madera"
 about:
   template: marquee
   links:
@@ -12,28 +14,31 @@ about:
       href: https://linkedin.com/in/juanriera/
     - icon: github
       text: Github
-      href: https://github.com/juanriera/    
+      href: https://github.com/juanriera/
     - icon: bluesky
       text: Bluesky
       href: https://bsky.app/profile/juanriera.bsky.social
     - icon: mastodon
       text: Mastodon
       href: https://mstdn.social/@juanriera
-comments: false      
+comments: false
 ---
 
-En las cabañas de los pastores del macizo occidental de los Picos de Europa, en las que se elabora el queso de Gamonéu, la talamera es la tabla en la que se colocan los útiles de la cocina y también los quesos para que se sequen al humo.
+En las cabañas de los pastores del macizo occidental de los Picos de Europa, en las que se elabora el queso de Gamonéu, la *talamera* es la tabla en la que se colocan los útiles de la cocina y también los quesos para que se sequen al humo. 
 
-Las páginas de **La Talamera** nacen de un mismo interés visto desde dos ángulos: el queso como objeto de estudio, y los datos como herramienta para entenderlo mejor.
+De ahí toma su nombre **La Talamera**, el sitio en el que reúno mis libros y notas. Nace de un mismo interés visto desde dos ángulos: el queso como objeto de estudio, y los datos como herramienta para entenderlo mejor. Puedes leer más sobre mí en [esta página](about.qmd).
 
-Encontrarás aquí el acceso a diversos recursos:
+## Libros
 
-- [La mejora continua en la producción quesera](https://juanriera.github.io/mejora-continua/), libro web elaborado como apoyo al [Curso de Especialización de Formación Profesional de Grado Superior en Tecnología y Gestión Quesera](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21708), curso que contribuí a diseñar e impulsar junto con un equipo interdisciplinar de profesionales y docentes, y que desde 2024 forma parte de la oferta formativa de la Formación Profesional en España.
-- [Introducción a la tecnología quesera](https://juanriera.github.io/intro-queseria/) explica de forma sencilla la ciencia y la tecnología quesera.
-- [El queso como biorreactor](https://juanriera.github.io/queso-biorreactor/) aborda la tecnología quesera  desde la perspectiva de la ingeniería de bioprocesos. El queso se estudia como un reactor biológico, con sus balances de materia, sus biocatalizadores y sus cinéticas. Está pensado como material para un curso universitario.
-- [La gestión industrial de la quesería](https://github.com/juanriera/gestion-queseria) es un repositorio de varios documentos en PDF sobre tecnología quesera y gestión de la quesería, que complementan el libro anterior. En este repositorio se incluye una carpeta [recursos](https://github.com/juanriera/gestion-queseria/tree/main/recursos), desde la que se pueden descargar hojas de cálculo con diversos ejemplos y modelos.
-- El [cuaderno de notas](https://talamera.com/blog.html) incluye artículos sobre tecnología quesera y también otros contenidos diversos,  como análisis cuantitativos aplicados a la producción —los mismos que desarrollo en mi libro web o publico en LinkedIn— y ejemplos prácticos de estadística y visualización resueltos en Excel, R o Python, con el código disponible para quien quiera reproducirlos.
+Todos son de acceso libre.
 
-Los comentarios al cuaderno de notas están habilitados al pie de cada entrada. Para comentar es necesario tener una cuenta en GitHub, que es gratuita. Los comentarios se gestionan a través de [Giscus](https://giscus.app/).
+- [Introducción a la tecnología quesera](https://juanriera.github.io/intro-queseria/) explica de forma sencilla la ciencia y la tecnología del queso.
+- [El queso como biorreactor](https://juanriera.github.io/queso-biorreactor/) aborda la tecnología quesera desde la ingeniería de bioprocesos. El queso se estudia como un reactor biológico, con sus balances de materia, sus biocatalizadores y sus cinéticas. Está pensado como material para un curso universitario.
+- [La gestión industrial de la quesería](https://github.com/juanriera/gestion-queseria/blob/main/Gestion-industrial-de-la-queseria-2ed.pdf) (PDF) trata la gestión técnica y económica, la mejora continua y la calidad. Se acompaña de [otros documentos](https://github.com/juanriera/gestion-queseria) y de [hojas de cálculo](https://github.com/juanriera/gestion-queseria/tree/main/recursos) con ejemplos y modelos.
+- [La mejora continua en la producción quesera](https://juanriera.github.io/mejora-continua/) enseña a analizar datos industriales con Excel, Python y R.
 
-Este sitio web se publica utilizando [Quarto](https://quarto.org/) y [RStudio](https://posit.co/products/open-source/rstudio/), y está alojado en [GitHub Pages](https://pages.github.com/). En la elaboración de gráficos e imágenes utilizo principalmente [R](https://www.r-project.org/), y también otras herramientas libres como [Python](https://www.python.org/), [Inkscape](https://inkscape.org/) y [GIMP](https://www.gimp.org/). En la redacción y revisión de textos puedo utilizar [Claude](https://www.claude.ai) (Anthropic).
+Los dos últimos sirven de apoyo al [curso de especialización de Formación Profesional en Tecnología y gestión quesera](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21708), que contribuí a diseñar con un equipo de profesionales y docentes.
+
+## Cuaderno de notas
+
+El [cuaderno de notas](blog.qmd) reúne artículos sobre tecnología quesera, análisis de datos de producción y ejemplos de estadística y visualización en Excel, R o Python, con el código disponible.
