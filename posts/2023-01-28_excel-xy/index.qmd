@@ -2,7 +2,7 @@
 title: "Cómo hacer gráficos de dispersión multiserie en Microsoft Excel a partir de datos arreglados (*tidy data*)"
 author: "Juan Riera"
 date: 2023-01-28
-draft: true
+draft: false
 format: html
 image: "excel-graf-XY-final.png"
 execute: 
