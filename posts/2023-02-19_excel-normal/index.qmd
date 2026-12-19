@@ -6,8 +6,6 @@ date: 2023-02-19
 format: html
 image: "excel-norm-11.png"
 draft: false
-execute: 
-  freeze: true
 categories:
   - estadística
   - Excel

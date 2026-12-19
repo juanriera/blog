@@ -253,7 +253,7 @@ window.Quarto = {
 <section id="los-datos-del-aula-abundantes-en-variabilidad-limitados-en-densidad" class="level3">
 <h3 class="anchored" data-anchor-id="los-datos-del-aula-abundantes-en-variabilidad-limitados-en-densidad">Los datos del aula: abundantes en variabilidad, limitados en densidad</h3>
 <p>Las prácticas de elaboración de queso en FP de Industrias Alimentarias generan datos reales de proceso, pero con una estructura muy diferente a los datos de laboratorio industrial. Las medidas de pH se toman de forma manual, en los momentos que la dinámica del aula permite: al inicio antes de añadir los fermentos, en los controles periódicos durante la cuba, y en los puntos críticos del proceso (corte de cuajada, inicio de prensado, entrada en salmuera). El resultado es un conjunto de datos con tres características que condicionan el análisis.</p>
-<p>Veamos los datos originales; para ello inicializamos las bibliotecas que vamos a necesitar y leemoslos datos:</p>
+<p>Veamos los datos originales; para ello inicializamos las bibliotecas que vamos a necesitar y leemos los datos:</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Mostrar código R</summary>
@@ -279,23 +279,23 @@ Tabla&nbsp;1: Tabla original de datos
 </figcaption>
 <div aria-describedby="tbl-datos-raw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
-<div id="xdwpmpautd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#xdwpmpautd table {
+<div id="hhyljjjpco" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#hhyljjjpco table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#xdwpmpautd thead, #xdwpmpautd tbody, #xdwpmpautd tfoot, #xdwpmpautd tr, #xdwpmpautd td, #xdwpmpautd th {
+#hhyljjjpco thead, #hhyljjjpco tbody, #hhyljjjpco tfoot, #hhyljjjpco tr, #hhyljjjpco td, #hhyljjjpco th {
   border-style: none;
 }
 
-#xdwpmpautd p {
+#hhyljjjpco p {
   margin: 0;
   padding: 0;
 }
 
-#xdwpmpautd .gt_table {
+#hhyljjjpco .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -321,12 +321,12 @@ Tabla&nbsp;1: Tabla original de datos
   border-left-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_caption {
+#hhyljjjpco .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#xdwpmpautd .gt_title {
+#hhyljjjpco .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -338,7 +338,7 @@ Tabla&nbsp;1: Tabla original de datos
   border-bottom-width: 0;
 }
 
-#xdwpmpautd .gt_subtitle {
+#hhyljjjpco .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -350,7 +350,7 @@ Tabla&nbsp;1: Tabla original de datos
   border-top-width: 0;
 }
 
-#xdwpmpautd .gt_heading {
+#hhyljjjpco .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -362,13 +362,13 @@ Tabla&nbsp;1: Tabla original de datos
   border-right-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_bottom_border {
+#hhyljjjpco .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_col_headings {
+#hhyljjjpco .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -383,7 +383,7 @@ Tabla&nbsp;1: Tabla original de datos
   border-right-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_col_heading {
+#hhyljjjpco .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -403,7 +403,7 @@ Tabla&nbsp;1: Tabla original de datos
   overflow-x: hidden;
 }
 
-#xdwpmpautd .gt_column_spanner_outer {
+#hhyljjjpco .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -415,15 +415,15 @@ Tabla&nbsp;1: Tabla original de datos
   padding-right: 4px;
 }
 
-#xdwpmpautd .gt_column_spanner_outer:first-child {
+#hhyljjjpco .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#xdwpmpautd .gt_column_spanner_outer:last-child {
+#hhyljjjpco .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#xdwpmpautd .gt_column_spanner {
+#hhyljjjpco .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -435,11 +435,11 @@ Tabla&nbsp;1: Tabla original de datos
   width: 100%;
 }
 
-#xdwpmpautd .gt_spanner_row {
+#hhyljjjpco .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#xdwpmpautd .gt_group_heading {
+#hhyljjjpco .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -465,7 +465,7 @@ Tabla&nbsp;1: Tabla original de datos
   text-align: left;
 }
 
-#xdwpmpautd .gt_empty_group_heading {
+#hhyljjjpco .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -480,15 +480,15 @@ Tabla&nbsp;1: Tabla original de datos
   vertical-align: middle;
 }
 
-#xdwpmpautd .gt_from_md > :first-child {
+#hhyljjjpco .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#xdwpmpautd .gt_from_md > :last-child {
+#hhyljjjpco .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#xdwpmpautd .gt_row {
+#hhyljjjpco .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -507,7 +507,7 @@ Tabla&nbsp;1: Tabla original de datos
   overflow-x: hidden;
 }
 
-#xdwpmpautd .gt_stub {
+#hhyljjjpco .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -520,7 +520,7 @@ Tabla&nbsp;1: Tabla original de datos
   padding-right: 5px;
 }
 
-#xdwpmpautd .gt_stub_row_group {
+#hhyljjjpco .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -534,15 +534,15 @@ Tabla&nbsp;1: Tabla original de datos
   vertical-align: top;
 }
 
-#xdwpmpautd .gt_row_group_first td {
+#hhyljjjpco .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#xdwpmpautd .gt_row_group_first th {
+#hhyljjjpco .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#xdwpmpautd .gt_summary_row {
+#hhyljjjpco .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -552,16 +552,16 @@ Tabla&nbsp;1: Tabla original de datos
   padding-right: 5px;
 }
 
-#xdwpmpautd .gt_first_summary_row {
+#hhyljjjpco .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_first_summary_row.thick {
+#hhyljjjpco .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#xdwpmpautd .gt_last_summary_row {
+#hhyljjjpco .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -571,7 +571,7 @@ Tabla&nbsp;1: Tabla original de datos
   border-bottom-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_grand_summary_row {
+#hhyljjjpco .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -581,7 +581,7 @@ Tabla&nbsp;1: Tabla original de datos
   padding-right: 5px;
 }
 
-#xdwpmpautd .gt_first_grand_summary_row {
+#hhyljjjpco .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -591,7 +591,7 @@ Tabla&nbsp;1: Tabla original de datos
   border-top-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_last_grand_summary_row_top {
+#hhyljjjpco .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -601,11 +601,11 @@ Tabla&nbsp;1: Tabla original de datos
   border-bottom-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_striped {
+#hhyljjjpco .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#xdwpmpautd .gt_table_body {
+#hhyljjjpco .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -614,7 +614,7 @@ Tabla&nbsp;1: Tabla original de datos
   border-bottom-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_footnotes {
+#hhyljjjpco .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -628,7 +628,7 @@ Tabla&nbsp;1: Tabla original de datos
   border-right-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_footnote {
+#hhyljjjpco .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -637,7 +637,7 @@ Tabla&nbsp;1: Tabla original de datos
   padding-right: 5px;
 }
 
-#xdwpmpautd .gt_sourcenotes {
+#hhyljjjpco .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -651,7 +651,7 @@ Tabla&nbsp;1: Tabla original de datos
   border-right-color: #D3D3D3;
 }
 
-#xdwpmpautd .gt_sourcenote {
+#hhyljjjpco .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -659,72 +659,72 @@ Tabla&nbsp;1: Tabla original de datos
   padding-right: 5px;
 }
 
-#xdwpmpautd .gt_left {
+#hhyljjjpco .gt_left {
   text-align: left;
 }
 
-#xdwpmpautd .gt_center {
+#hhyljjjpco .gt_center {
   text-align: center;
 }
 
-#xdwpmpautd .gt_right {
+#hhyljjjpco .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#xdwpmpautd .gt_font_normal {
+#hhyljjjpco .gt_font_normal {
   font-weight: normal;
 }
 
-#xdwpmpautd .gt_font_bold {
+#hhyljjjpco .gt_font_bold {
   font-weight: bold;
 }
 
-#xdwpmpautd .gt_font_italic {
+#hhyljjjpco .gt_font_italic {
   font-style: italic;
 }
 
-#xdwpmpautd .gt_super {
+#hhyljjjpco .gt_super {
   font-size: 65%;
 }
 
-#xdwpmpautd .gt_footnote_marks {
+#hhyljjjpco .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#xdwpmpautd .gt_asterisk {
+#hhyljjjpco .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#xdwpmpautd .gt_indent_1 {
+#hhyljjjpco .gt_indent_1 {
   text-indent: 5px;
 }
 
-#xdwpmpautd .gt_indent_2 {
+#hhyljjjpco .gt_indent_2 {
   text-indent: 10px;
 }
 
-#xdwpmpautd .gt_indent_3 {
+#hhyljjjpco .gt_indent_3 {
   text-indent: 15px;
 }
 
-#xdwpmpautd .gt_indent_4 {
+#hhyljjjpco .gt_indent_4 {
   text-indent: 20px;
 }
 
-#xdwpmpautd .gt_indent_5 {
+#hhyljjjpco .gt_indent_5 {
   text-indent: 25px;
 }
 
-#xdwpmpautd .katex-display {
+#hhyljjjpco .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#xdwpmpautd div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#hhyljjjpco div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1130,23 +1130,23 @@ Tabla&nbsp;2: Tabla de datos editados
 </figcaption>
 <div aria-describedby="tbl-datos-ed-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
-<div id="tfidieapnp" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#tfidieapnp table {
+<div id="yfxeqeyinr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#yfxeqeyinr table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#tfidieapnp thead, #tfidieapnp tbody, #tfidieapnp tfoot, #tfidieapnp tr, #tfidieapnp td, #tfidieapnp th {
+#yfxeqeyinr thead, #yfxeqeyinr tbody, #yfxeqeyinr tfoot, #yfxeqeyinr tr, #yfxeqeyinr td, #yfxeqeyinr th {
   border-style: none;
 }
 
-#tfidieapnp p {
+#yfxeqeyinr p {
   margin: 0;
   padding: 0;
 }
 
-#tfidieapnp .gt_table {
+#yfxeqeyinr .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1172,12 +1172,12 @@ Tabla&nbsp;2: Tabla de datos editados
   border-left-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_caption {
+#yfxeqeyinr .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#tfidieapnp .gt_title {
+#yfxeqeyinr .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1189,7 +1189,7 @@ Tabla&nbsp;2: Tabla de datos editados
   border-bottom-width: 0;
 }
 
-#tfidieapnp .gt_subtitle {
+#yfxeqeyinr .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1201,7 +1201,7 @@ Tabla&nbsp;2: Tabla de datos editados
   border-top-width: 0;
 }
 
-#tfidieapnp .gt_heading {
+#yfxeqeyinr .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1213,13 +1213,13 @@ Tabla&nbsp;2: Tabla de datos editados
   border-right-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_bottom_border {
+#yfxeqeyinr .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_col_headings {
+#yfxeqeyinr .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1234,7 +1234,7 @@ Tabla&nbsp;2: Tabla de datos editados
   border-right-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_col_heading {
+#yfxeqeyinr .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1254,7 +1254,7 @@ Tabla&nbsp;2: Tabla de datos editados
   overflow-x: hidden;
 }
 
-#tfidieapnp .gt_column_spanner_outer {
+#yfxeqeyinr .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1266,15 +1266,15 @@ Tabla&nbsp;2: Tabla de datos editados
   padding-right: 4px;
 }
 
-#tfidieapnp .gt_column_spanner_outer:first-child {
+#yfxeqeyinr .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#tfidieapnp .gt_column_spanner_outer:last-child {
+#yfxeqeyinr .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#tfidieapnp .gt_column_spanner {
+#yfxeqeyinr .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1286,11 +1286,11 @@ Tabla&nbsp;2: Tabla de datos editados
   width: 100%;
 }
 
-#tfidieapnp .gt_spanner_row {
+#yfxeqeyinr .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#tfidieapnp .gt_group_heading {
+#yfxeqeyinr .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1316,7 +1316,7 @@ Tabla&nbsp;2: Tabla de datos editados
   text-align: left;
 }
 
-#tfidieapnp .gt_empty_group_heading {
+#yfxeqeyinr .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1331,15 +1331,15 @@ Tabla&nbsp;2: Tabla de datos editados
   vertical-align: middle;
 }
 
-#tfidieapnp .gt_from_md > :first-child {
+#yfxeqeyinr .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#tfidieapnp .gt_from_md > :last-child {
+#yfxeqeyinr .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#tfidieapnp .gt_row {
+#yfxeqeyinr .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1358,7 +1358,7 @@ Tabla&nbsp;2: Tabla de datos editados
   overflow-x: hidden;
 }
 
-#tfidieapnp .gt_stub {
+#yfxeqeyinr .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1371,7 +1371,7 @@ Tabla&nbsp;2: Tabla de datos editados
   padding-right: 5px;
 }
 
-#tfidieapnp .gt_stub_row_group {
+#yfxeqeyinr .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1385,15 +1385,15 @@ Tabla&nbsp;2: Tabla de datos editados
   vertical-align: top;
 }
 
-#tfidieapnp .gt_row_group_first td {
+#yfxeqeyinr .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#tfidieapnp .gt_row_group_first th {
+#yfxeqeyinr .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#tfidieapnp .gt_summary_row {
+#yfxeqeyinr .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1403,16 +1403,16 @@ Tabla&nbsp;2: Tabla de datos editados
   padding-right: 5px;
 }
 
-#tfidieapnp .gt_first_summary_row {
+#yfxeqeyinr .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_first_summary_row.thick {
+#yfxeqeyinr .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#tfidieapnp .gt_last_summary_row {
+#yfxeqeyinr .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1422,7 +1422,7 @@ Tabla&nbsp;2: Tabla de datos editados
   border-bottom-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_grand_summary_row {
+#yfxeqeyinr .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1432,7 +1432,7 @@ Tabla&nbsp;2: Tabla de datos editados
   padding-right: 5px;
 }
 
-#tfidieapnp .gt_first_grand_summary_row {
+#yfxeqeyinr .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1442,7 +1442,7 @@ Tabla&nbsp;2: Tabla de datos editados
   border-top-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_last_grand_summary_row_top {
+#yfxeqeyinr .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1452,11 +1452,11 @@ Tabla&nbsp;2: Tabla de datos editados
   border-bottom-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_striped {
+#yfxeqeyinr .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#tfidieapnp .gt_table_body {
+#yfxeqeyinr .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1465,7 +1465,7 @@ Tabla&nbsp;2: Tabla de datos editados
   border-bottom-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_footnotes {
+#yfxeqeyinr .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1479,7 +1479,7 @@ Tabla&nbsp;2: Tabla de datos editados
   border-right-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_footnote {
+#yfxeqeyinr .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1488,7 +1488,7 @@ Tabla&nbsp;2: Tabla de datos editados
   padding-right: 5px;
 }
 
-#tfidieapnp .gt_sourcenotes {
+#yfxeqeyinr .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1502,7 +1502,7 @@ Tabla&nbsp;2: Tabla de datos editados
   border-right-color: #D3D3D3;
 }
 
-#tfidieapnp .gt_sourcenote {
+#yfxeqeyinr .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1510,72 +1510,72 @@ Tabla&nbsp;2: Tabla de datos editados
   padding-right: 5px;
 }
 
-#tfidieapnp .gt_left {
+#yfxeqeyinr .gt_left {
   text-align: left;
 }
 
-#tfidieapnp .gt_center {
+#yfxeqeyinr .gt_center {
   text-align: center;
 }
 
-#tfidieapnp .gt_right {
+#yfxeqeyinr .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#tfidieapnp .gt_font_normal {
+#yfxeqeyinr .gt_font_normal {
   font-weight: normal;
 }
 
-#tfidieapnp .gt_font_bold {
+#yfxeqeyinr .gt_font_bold {
   font-weight: bold;
 }
 
-#tfidieapnp .gt_font_italic {
+#yfxeqeyinr .gt_font_italic {
   font-style: italic;
 }
 
-#tfidieapnp .gt_super {
+#yfxeqeyinr .gt_super {
   font-size: 65%;
 }
 
-#tfidieapnp .gt_footnote_marks {
+#yfxeqeyinr .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#tfidieapnp .gt_asterisk {
+#yfxeqeyinr .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#tfidieapnp .gt_indent_1 {
+#yfxeqeyinr .gt_indent_1 {
   text-indent: 5px;
 }
 
-#tfidieapnp .gt_indent_2 {
+#yfxeqeyinr .gt_indent_2 {
   text-indent: 10px;
 }
 
-#tfidieapnp .gt_indent_3 {
+#yfxeqeyinr .gt_indent_3 {
   text-indent: 15px;
 }
 
-#tfidieapnp .gt_indent_4 {
+#yfxeqeyinr .gt_indent_4 {
   text-indent: 20px;
 }
 
-#tfidieapnp .gt_indent_5 {
+#yfxeqeyinr .gt_indent_5 {
   text-indent: 25px;
 }
 
-#tfidieapnp .katex-display {
+#yfxeqeyinr .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#tfidieapnp div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#yfxeqeyinr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2041,23 +2041,23 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
 </figcaption>
 <div aria-describedby="tbl-param-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
-<div id="qazpjkklli" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#qazpjkklli table {
+<div id="hxzsgstshm" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#hxzsgstshm table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#qazpjkklli thead, #qazpjkklli tbody, #qazpjkklli tfoot, #qazpjkklli tr, #qazpjkklli td, #qazpjkklli th {
+#hxzsgstshm thead, #hxzsgstshm tbody, #hxzsgstshm tfoot, #hxzsgstshm tr, #hxzsgstshm td, #hxzsgstshm th {
   border-style: none;
 }
 
-#qazpjkklli p {
+#hxzsgstshm p {
   margin: 0;
   padding: 0;
 }
 
-#qazpjkklli .gt_table {
+#hxzsgstshm .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2083,12 +2083,12 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-left-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_caption {
+#hxzsgstshm .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#qazpjkklli .gt_title {
+#hxzsgstshm .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2100,7 +2100,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-bottom-width: 0;
 }
 
-#qazpjkklli .gt_subtitle {
+#hxzsgstshm .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2112,7 +2112,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-top-width: 0;
 }
 
-#qazpjkklli .gt_heading {
+#hxzsgstshm .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2124,13 +2124,13 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-right-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_bottom_border {
+#hxzsgstshm .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_col_headings {
+#hxzsgstshm .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2145,7 +2145,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-right-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_col_heading {
+#hxzsgstshm .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2165,7 +2165,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   overflow-x: hidden;
 }
 
-#qazpjkklli .gt_column_spanner_outer {
+#hxzsgstshm .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2177,15 +2177,15 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   padding-right: 4px;
 }
 
-#qazpjkklli .gt_column_spanner_outer:first-child {
+#hxzsgstshm .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#qazpjkklli .gt_column_spanner_outer:last-child {
+#hxzsgstshm .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#qazpjkklli .gt_column_spanner {
+#hxzsgstshm .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2197,11 +2197,11 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   width: 100%;
 }
 
-#qazpjkklli .gt_spanner_row {
+#hxzsgstshm .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#qazpjkklli .gt_group_heading {
+#hxzsgstshm .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2227,7 +2227,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   text-align: left;
 }
 
-#qazpjkklli .gt_empty_group_heading {
+#hxzsgstshm .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2242,15 +2242,15 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   vertical-align: middle;
 }
 
-#qazpjkklli .gt_from_md > :first-child {
+#hxzsgstshm .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#qazpjkklli .gt_from_md > :last-child {
+#hxzsgstshm .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#qazpjkklli .gt_row {
+#hxzsgstshm .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2269,7 +2269,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   overflow-x: hidden;
 }
 
-#qazpjkklli .gt_stub {
+#hxzsgstshm .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2282,7 +2282,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   padding-right: 5px;
 }
 
-#qazpjkklli .gt_stub_row_group {
+#hxzsgstshm .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2296,15 +2296,15 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   vertical-align: top;
 }
 
-#qazpjkklli .gt_row_group_first td {
+#hxzsgstshm .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#qazpjkklli .gt_row_group_first th {
+#hxzsgstshm .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#qazpjkklli .gt_summary_row {
+#hxzsgstshm .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2314,16 +2314,16 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   padding-right: 5px;
 }
 
-#qazpjkklli .gt_first_summary_row {
+#hxzsgstshm .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_first_summary_row.thick {
+#hxzsgstshm .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#qazpjkklli .gt_last_summary_row {
+#hxzsgstshm .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2333,7 +2333,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-bottom-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_grand_summary_row {
+#hxzsgstshm .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2343,7 +2343,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   padding-right: 5px;
 }
 
-#qazpjkklli .gt_first_grand_summary_row {
+#hxzsgstshm .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2353,7 +2353,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-top-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_last_grand_summary_row_top {
+#hxzsgstshm .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2363,11 +2363,11 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-bottom-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_striped {
+#hxzsgstshm .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#qazpjkklli .gt_table_body {
+#hxzsgstshm .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2376,7 +2376,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-bottom-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_footnotes {
+#hxzsgstshm .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2390,7 +2390,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-right-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_footnote {
+#hxzsgstshm .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2399,7 +2399,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   padding-right: 5px;
 }
 
-#qazpjkklli .gt_sourcenotes {
+#hxzsgstshm .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2413,7 +2413,7 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   border-right-color: #D3D3D3;
 }
 
-#qazpjkklli .gt_sourcenote {
+#hxzsgstshm .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2421,72 +2421,72 @@ Tabla&nbsp;3: Tabla de parámetros del modelo logístico
   padding-right: 5px;
 }
 
-#qazpjkklli .gt_left {
+#hxzsgstshm .gt_left {
   text-align: left;
 }
 
-#qazpjkklli .gt_center {
+#hxzsgstshm .gt_center {
   text-align: center;
 }
 
-#qazpjkklli .gt_right {
+#hxzsgstshm .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#qazpjkklli .gt_font_normal {
+#hxzsgstshm .gt_font_normal {
   font-weight: normal;
 }
 
-#qazpjkklli .gt_font_bold {
+#hxzsgstshm .gt_font_bold {
   font-weight: bold;
 }
 
-#qazpjkklli .gt_font_italic {
+#hxzsgstshm .gt_font_italic {
   font-style: italic;
 }
 
-#qazpjkklli .gt_super {
+#hxzsgstshm .gt_super {
   font-size: 65%;
 }
 
-#qazpjkklli .gt_footnote_marks {
+#hxzsgstshm .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#qazpjkklli .gt_asterisk {
+#hxzsgstshm .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#qazpjkklli .gt_indent_1 {
+#hxzsgstshm .gt_indent_1 {
   text-indent: 5px;
 }
 
-#qazpjkklli .gt_indent_2 {
+#hxzsgstshm .gt_indent_2 {
   text-indent: 10px;
 }
 
-#qazpjkklli .gt_indent_3 {
+#hxzsgstshm .gt_indent_3 {
   text-indent: 15px;
 }
 
-#qazpjkklli .gt_indent_4 {
+#hxzsgstshm .gt_indent_4 {
   text-indent: 20px;
 }
 
-#qazpjkklli .gt_indent_5 {
+#hxzsgstshm .gt_indent_5 {
   text-indent: 25px;
 }
 
-#qazpjkklli .katex-display {
+#hxzsgstshm .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#qazpjkklli div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#hxzsgstshm div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>

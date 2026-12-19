@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Modelizar la curva de acidificación del queso – La Talamera</title>
+<title>La curva de acidificación del queso – La Talamera</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -186,8 +186,8 @@ window.Quarto = {
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">Modelizar la curva de acidificación del queso</h1>
-            <p class="subtitle lead">Qué nos dice el pH cuando aprendemos a escucharlo</p>
+      <h1 class="title">La curva de acidificación del queso</h1>
+            <p class="subtitle lead">Modelos logístico, de Gompertz y de Richards</p>
                                 <div class="quarto-categories">
                 <div class="quarto-category">queso</div>
                 <div class="quarto-category">modelos matemáticos</div>
@@ -345,23 +345,23 @@ window.Quarto = {
 <p>La velocidad máxima de acidificación <span class="math inline">\(V_{max}\)</span> se calculó numéricamente como el máximo de la derivada discreta <span class="math display">\[V_{max}=-\frac{dpH}{dt}\]</span> sobre una secuencia de 1000 puntos equiespaciados dentro del intervalo de ajuste, aplicada sobre la curva ajustada de cada modelo. Este enfoque, aunque introduce un error de discretización de orden <span class="math inline">\(O(h) ≈ 10⁻³\)</span> unidades de <span class="math inline">\(pH·h⁻¹\)</span>, garantiza comparabilidad entre modelos: en Gompertz y Logística el resultado es equivalente a la expresión analítica exacta (<span class="math inline">\(r \cdot (A-K)/e\)</span> y <span class="math inline">\(r \cdot (A-K)/4\)</span>, respectivamente); en Richards, <span class="math inline">\(V_{max}\)</span> depende además del parámetro <span class="math inline">\(\nu\)</span>.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="aotuhewbfj" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#aotuhewbfj table {
+<div id="elkcdjbrgj" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#elkcdjbrgj table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#aotuhewbfj thead, #aotuhewbfj tbody, #aotuhewbfj tfoot, #aotuhewbfj tr, #aotuhewbfj td, #aotuhewbfj th {
+#elkcdjbrgj thead, #elkcdjbrgj tbody, #elkcdjbrgj tfoot, #elkcdjbrgj tr, #elkcdjbrgj td, #elkcdjbrgj th {
   border-style: none;
 }
 
-#aotuhewbfj p {
+#elkcdjbrgj p {
   margin: 0;
   padding: 0;
 }
 
-#aotuhewbfj .gt_table {
+#elkcdjbrgj .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -387,12 +387,12 @@ window.Quarto = {
   border-left-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_caption {
+#elkcdjbrgj .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#aotuhewbfj .gt_title {
+#elkcdjbrgj .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -404,7 +404,7 @@ window.Quarto = {
   border-bottom-width: 0;
 }
 
-#aotuhewbfj .gt_subtitle {
+#elkcdjbrgj .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -416,7 +416,7 @@ window.Quarto = {
   border-top-width: 0;
 }
 
-#aotuhewbfj .gt_heading {
+#elkcdjbrgj .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -428,13 +428,13 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_bottom_border {
+#elkcdjbrgj .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_col_headings {
+#elkcdjbrgj .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -449,7 +449,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_col_heading {
+#elkcdjbrgj .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -469,7 +469,7 @@ window.Quarto = {
   overflow-x: hidden;
 }
 
-#aotuhewbfj .gt_column_spanner_outer {
+#elkcdjbrgj .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -481,15 +481,15 @@ window.Quarto = {
   padding-right: 4px;
 }
 
-#aotuhewbfj .gt_column_spanner_outer:first-child {
+#elkcdjbrgj .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#aotuhewbfj .gt_column_spanner_outer:last-child {
+#elkcdjbrgj .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#aotuhewbfj .gt_column_spanner {
+#elkcdjbrgj .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -501,11 +501,11 @@ window.Quarto = {
   width: 100%;
 }
 
-#aotuhewbfj .gt_spanner_row {
+#elkcdjbrgj .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#aotuhewbfj .gt_group_heading {
+#elkcdjbrgj .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -531,7 +531,7 @@ window.Quarto = {
   text-align: left;
 }
 
-#aotuhewbfj .gt_empty_group_heading {
+#elkcdjbrgj .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -546,15 +546,15 @@ window.Quarto = {
   vertical-align: middle;
 }
 
-#aotuhewbfj .gt_from_md > :first-child {
+#elkcdjbrgj .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#aotuhewbfj .gt_from_md > :last-child {
+#elkcdjbrgj .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#aotuhewbfj .gt_row {
+#elkcdjbrgj .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -573,7 +573,7 @@ window.Quarto = {
   overflow-x: hidden;
 }
 
-#aotuhewbfj .gt_stub {
+#elkcdjbrgj .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -586,7 +586,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#aotuhewbfj .gt_stub_row_group {
+#elkcdjbrgj .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -600,15 +600,15 @@ window.Quarto = {
   vertical-align: top;
 }
 
-#aotuhewbfj .gt_row_group_first td {
+#elkcdjbrgj .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#aotuhewbfj .gt_row_group_first th {
+#elkcdjbrgj .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#aotuhewbfj .gt_summary_row {
+#elkcdjbrgj .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -618,16 +618,16 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#aotuhewbfj .gt_first_summary_row {
+#elkcdjbrgj .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_first_summary_row.thick {
+#elkcdjbrgj .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#aotuhewbfj .gt_last_summary_row {
+#elkcdjbrgj .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -637,7 +637,7 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_grand_summary_row {
+#elkcdjbrgj .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -647,7 +647,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#aotuhewbfj .gt_first_grand_summary_row {
+#elkcdjbrgj .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -657,7 +657,7 @@ window.Quarto = {
   border-top-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_last_grand_summary_row_top {
+#elkcdjbrgj .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -667,11 +667,11 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_striped {
+#elkcdjbrgj .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#aotuhewbfj .gt_table_body {
+#elkcdjbrgj .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -680,7 +680,7 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_footnotes {
+#elkcdjbrgj .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -694,7 +694,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_footnote {
+#elkcdjbrgj .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -703,7 +703,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#aotuhewbfj .gt_sourcenotes {
+#elkcdjbrgj .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -717,7 +717,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#aotuhewbfj .gt_sourcenote {
+#elkcdjbrgj .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -725,72 +725,72 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#aotuhewbfj .gt_left {
+#elkcdjbrgj .gt_left {
   text-align: left;
 }
 
-#aotuhewbfj .gt_center {
+#elkcdjbrgj .gt_center {
   text-align: center;
 }
 
-#aotuhewbfj .gt_right {
+#elkcdjbrgj .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#aotuhewbfj .gt_font_normal {
+#elkcdjbrgj .gt_font_normal {
   font-weight: normal;
 }
 
-#aotuhewbfj .gt_font_bold {
+#elkcdjbrgj .gt_font_bold {
   font-weight: bold;
 }
 
-#aotuhewbfj .gt_font_italic {
+#elkcdjbrgj .gt_font_italic {
   font-style: italic;
 }
 
-#aotuhewbfj .gt_super {
+#elkcdjbrgj .gt_super {
   font-size: 65%;
 }
 
-#aotuhewbfj .gt_footnote_marks {
+#elkcdjbrgj .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#aotuhewbfj .gt_asterisk {
+#elkcdjbrgj .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#aotuhewbfj .gt_indent_1 {
+#elkcdjbrgj .gt_indent_1 {
   text-indent: 5px;
 }
 
-#aotuhewbfj .gt_indent_2 {
+#elkcdjbrgj .gt_indent_2 {
   text-indent: 10px;
 }
 
-#aotuhewbfj .gt_indent_3 {
+#elkcdjbrgj .gt_indent_3 {
   text-indent: 15px;
 }
 
-#aotuhewbfj .gt_indent_4 {
+#elkcdjbrgj .gt_indent_4 {
   text-indent: 20px;
 }
 
-#aotuhewbfj .gt_indent_5 {
+#elkcdjbrgj .gt_indent_5 {
   text-indent: 25px;
 }
 
-#aotuhewbfj .katex-display {
+#elkcdjbrgj .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#aotuhewbfj div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#elkcdjbrgj div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>

@@ -7,8 +7,6 @@ image: "imagenes/_DSC5588-2011-10-23-1749.png"
 lang: es
 bibliography: gamoneu-azul.bib
 csl: vancouver-ama.csl
-execute:
-  freeze: true
 ---
 
 ## Resumen {.unnumbered}

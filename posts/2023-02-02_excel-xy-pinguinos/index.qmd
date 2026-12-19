@@ -5,8 +5,6 @@ author: "Juan Riera"
 date: 2023-02-02
 format: html
 image: "pinguinos2.png"
-execute: 
-  freeze: true
 categories:
   - estadística
   - Excel

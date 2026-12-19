@@ -7,7 +7,6 @@ categories: [estadística, R]
 image: "histograma-normal.png"
 draft: false
 execute:
-  freeze: true
   message: false
   warning: false
 format:

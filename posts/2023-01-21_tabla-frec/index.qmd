@@ -4,8 +4,6 @@ author: "Juan Riera"
 date: 2023-01-21
 format: html
 editor: visual
-execute: 
-  freeze: true
 categories:
   - estadística
   - R
@@ -77,10 +75,10 @@ Ahora sí está completa nuestra tabla de frecuencias.
 
 Resumiendo los pasos que hemos dado,
 
--   seleccionamos la variable de la que queremos hacer la tabla de frecuencias
--   creamos una nueva variable con los intervalos que deseamos
--   agrupamos los intervalos creando una nueva variable que recoge las frecuencias
--   completamos los casos vacíos para que aparezcan con el valor $cero$
+- seleccionamos la variable de la que queremos hacer la tabla de frecuencias
+- creamos una nueva variable con los intervalos que deseamos
+- agrupamos los intervalos creando una nueva variable que recoge las frecuencias
+- completamos los casos vacíos para que aparezcan con el valor $cero$
 
 Si queremos utilizar la tabla de frecuencias, podemos guardarla en una variable.
 

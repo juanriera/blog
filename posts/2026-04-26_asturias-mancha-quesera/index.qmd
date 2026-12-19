@@ -8,8 +8,6 @@ image: "quesos-asturianos.jpg"
 draft: false
 lang: es
 editor: source
-execute: 
-  freeze: true
 fig-cap-location: top
 bibliography: referencias_asturias.bib
 csl: vancouver-superscript.csl
