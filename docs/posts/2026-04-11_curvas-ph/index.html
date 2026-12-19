@@ -236,13 +236,14 @@ window.Quarto = {
 
 
 
-<p>Hay un dato que todo quesero registra y pocos analizan con la profundidad que merece: la curva de descenso del pH durante la elaboración. Sin embargo, el perfil de descenso de esta curva y sus límites determinan el grado de desmineralización, que tiene una gran influencia en la textura final, y su conocimiento y manejo es una herramienta fundamental en el control de la textura del queso.</p>
+<p>Hay un dato que todo quesero registra y pocos analizan con la profundidad que merece: la curva de descenso del pH durante la elaboración. Sin embargo, el perfil de descenso de esta curva, junto con el ritmo del desuerado, condiciona la mineralización del queso y, a través de ella, su textura. Conocerlo y manejarlo es una herramienta fundamental de control del proceso.</p>
 <p>La modelización matemática de las curvas de acidificación <span class="citation" data-cites="Mietton1994">(<a href="#ref-Mietton1994" role="doc-biblioref">Mietton et&nbsp;al., 1994</a>)</span> tiene su base en el modelado de las curvas de crecimiento microbiano, un campo con raíces en los años noventa <span class="citation" data-cites="Zwietering1990 Baranyi1994">(<a href="#ref-Baranyi1994" role="doc-biblioref">Baranyi &amp; Roberts, 1994</a>; <a href="#ref-Zwietering1990" role="doc-biblioref">Zwietering et&nbsp;al., 1990</a>)</span> que sigue siendo activo y relevante, tanto en microbiología predictiva como en seguridad alimentaria <span class="citation" data-cites="Dey2025">(<a href="#ref-Dey2025" role="doc-biblioref">Dey et&nbsp;al., 2025</a>)</span>. En este artículo explico cómo aplicar esos conceptos a la curva de acidificación láctica en quesería, qué información extraemos de sus parámetros y cómo elegir entre modelos según los datos disponibles.</p>
 <section id="por-qué-la-curva-de-acidificación-importa-más-de-lo-que-parece" class="level2">
 <h2 class="anchored" data-anchor-id="por-qué-la-curva-de-acidificación-importa-más-de-lo-que-parece">Por qué la curva de acidificación importa más de lo que parece</h2>
 <p>Durante las primeras horas de elaboración, los fermentos lácticos convierten la lactosa en ácido láctico. El pH desciende desde ~6,8 en la leche hasta valores que en una pasta prensada se sitúan entre 5,1 y 5,4, y que en pastas blandas o quesos azules pueden llegar a 4,6–4,9. Este descenso no es solo un indicador de actividad bacteriana: controla tres procesos simultáneos con consecuencias tecnológicas directas.</p>
-<p>El primero es la <strong>desmineralización de la cuajada</strong>. A medida que el pH desciende, el calcio coloidal asociado a la red de caseína se solubiliza y pasa al suero. La cuajada pierde rigidez progresivamente y adquiere las propiedades reológicas características del queso maduro. El grado total de desmineralización está determinado principalmente por <span class="math inline">\(K\)</span>: cuanto más bajo sea el pH final, mayor es la solubilización del fosfato cálcico coloidal y mayor la pérdida de calcio unido a la caseína <span class="citation" data-cites="Fox2017 Lucey1993">(<a href="#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>; <a href="#ref-Lucey1993" role="doc-biblioref">Lucey &amp; Fox, 1993</a>)</span>. Fox señala explícitamente que la tasa de acidificación (el parámetro <span class="math inline">\(r\)</span> del modelo) afecta al grado de disolución del CCP y, con él, a las propiedades reológicas del queso <span class="citation" data-cites="Fox2017">(<a href="#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>)</span>, pero la dirección exacta de ese efecto sobre la textura cuando <span class="math inline">\(K\)</span> es constante no está completamente establecida en la literatura y es objeto de investigación. Lo que sí está claro es que <span class="math inline">\(K\)</span> es la palanca principal: quesos con <span class="math inline">\(K\)</span> bajo (mayor acidificación) están más desmineralizados, tienen menos calcio insoluble unido a la caseína, y tienden a una textura más corta y friable; quesos con <span class="math inline">\(K\)</span> alto retienen más calcio coloidal y presentan texturas más elásticas y largas <span class="citation" data-cites="Fox2017">(<a href="#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>)</span>. En tecnologías de pasta blanda o queso azul, la acidificación más intensa (<span class="math inline">\(K\)</span> más bajo, en el rango 4,6–4,9) produce una desmineralización más completa que reduce la rigidez de la matriz de paracaseína y la hace más accesible a las enzimas proteolíticas, de modo que la desmineralización actúa como condición previa necesaria para la proteólisis primaria durante la maduración <span class="citation" data-cites="Lucey1993 OMahony2005">(<a href="#ref-Lucey1993" role="doc-biblioref">Lucey &amp; Fox, 1993</a>; <a href="#ref-OMahony2005" role="doc-biblioref">O’Mahony et&nbsp;al., 2005</a>)</span>. Este proceso proteolítico posterior producido por el hongo azul es el que favorece el desarrollo tanto de las texturas fundentes y cremosas como del sabor y aroma característicos de esas variedades.</p>
-<p>El segundo proceso es el <strong>control microbiológico</strong>. La caída de pH es la barrera primaria contra patógenos como <em>Listeria monocytogenes</em>, <em>Staphylococcus aureus</em> o coliformes. La velocidad con que se alcanza el pH inhibidor es tan importante como el pH final: un arranque lento da tiempo a que la flora indeseable se establezca antes de que la acidez la frene <span class="citation" data-cites="Mietton1994">(<a href="#ref-Mietton1994" role="doc-biblioref">Mietton et&nbsp;al., 1994</a>)</span>. Esto crea un dilema real entre textura y seguridad que analizaré más adelante.</p>
+<p>El primero es la <strong>desmineralización de la cuajada</strong>. A medida que el pH desciende, el fosfato cálcico coloidal asociado a la caseína se solubiliza <span class="citation" data-cites="Fox2017 Lucey1993">(<a href="#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>; <a href="#ref-Lucey1993" role="doc-biblioref">Lucey &amp; Fox, 1993</a>)</span>. Pero el calcio solubilizado solo abandona el queso con el suero: cuanto más bajo es el pH al separar la cuajada del suero, menos fosfato cálcico conserva el queso <span class="citation" data-cites="Fagan2017">(<a href="#ref-Fagan2017" role="doc-biblioref">Fagan et&nbsp;al., 2017</a>)</span>. Por eso el pH final no basta para conocer la mineralización. Un queso que se acidifica después del desmoldeo puede llegar a un pH bajo y conservar su calcio, que se redistribuye entre las formas coloidal y soluble, pero no sale del queso.</p>
+<p>Lo que cuenta, por tanto, no es la velocidad de acidificación por sí sola, sino qué pH tiene la cuajada mientras sale el suero: una acidificación rápida desmineraliza mucho si coincide con el desuerado, y poco si llega cuando el suero ya ha salido. Los dos extremos son la cuajada enzimática, muy mineralizada y de pasta ligada y elástica, y la cuajada láctica, poco mineralizada y de pasta plástica y frágil; entre ambas se sitúan las cuajadas mixtas. La curva de acidificación hay que leerla siempre junto con la del desuerado.</p>
+<p>El segundo proceso es el <strong>control microbiológico</strong>. La caída de pH es la barrera primaria contra patógenos como <em>Listeria monocytogenes</em>, <em>Staphylococcus aureus</em> o coliformes. La velocidad con que se alcanza el pH inhibidor es tan importante como el pH final: un arranque lento da tiempo a que la flora indeseable se establezca antes de que la acidez la frene <span class="citation" data-cites="Mietton1994">(<a href="#ref-Mietton1994" role="doc-biblioref">Mietton et&nbsp;al., 1994</a>)</span>.</p>
 <p>El tercero es la <strong>regulación de enzimas proteolíticas</strong>. La quimosina residual del cuajo, la plasmina de la leche y las enzimas microbianas tienen actividades muy dependientes del pH. El perfil de acidificación determina en buena medida qué proteólisis ocurrirá durante la maduración, y con ella el desarrollo del sabor y la textura a largo plazo; por debajo de pH 5 la actividad proteolítica de estas enzimas se ralentiza, al alejarse de su óptimo de actividad, y solo se produce en el caso de los azules o pastas blandas como resultado de la acción del <em>Penicillium</em> (sea <em>P. camemberti</em> o <em>P. roqueforti</em>). En esos casos, la proteólisis inducida por el hongo hace remontar el pH como consecuencia de la liberación de amonio, y lo sitúa en el óptimo de actuación del resto de enzimas.</p>
 <p>Para conocer y dominar el proceso es preciso conocer la curva entera, no solo el pH final. El ajuste del modelo a los datos experimentales permite estimar los parámetros de la curva a partir de los datos reales, lo que permite a su vez caracterizar la curva completa con pocos valores.</p>
 </section>
@@ -257,7 +258,7 @@ window.Quarto = {
 <p><span class="math display">\[\text{pH}(t) = K + \frac{A - K}{1 + \exp\!\bigl(r \cdot (t - t_i)\bigr)}\]</span></p>
 <p>Cuatro parámetros, cada uno con significado tecnológico directo:</p>
 <p><strong><span class="math inline">\(A\)</span></strong> (a veces referido como <span class="math inline">\(pH_{ini}\)</span>) es el pH inicial, en el momento de inocular los fermentos. Refleja el estado de la leche, su carga microbiana, su historial de refrigeración, su acidez de partida o sus tratamientos previos (incluyendo la premaduración). Fabricaciones con A sistemáticamente distinto entre lotes son una señal de irregularidad en la materia prima o de diferente manejo.</p>
-<p><strong><span class="math inline">\(K\)</span></strong> (a veces referido como <span class="math inline">\(pH_{fin}\)</span>) es el pH final al que converge la curva: la asíntota inferior, el pH al que llegará la cuajada al término de la acidificación activa. Es el parámetro tecnológicamente más relevante porque determina el grado total de desmineralización y, con él, la textura y el comportamiento del queso en maduración. En determinadas tecnologías de pasta prensada, K entre 5,25 y 5,35 indica una acidificación correcta; por encima de 5,35, acidificación incompleta; por debajo de 5,25, sobreacidificación. En otras tecnologías, estos valores pueden cambiar, pero la interpretación respecto a los valores de referencia es similar. Una <span class="math inline">\(K\)</span> anormalmente alta acompañada de <span class="math inline">\(V_{max}\)</span> baja es una señal de alerta: puede indicar bloqueo del fermento por fagos, inhibidores en la leche (antibióticos, residuos de detergentes) o competencia con flora contaminante. Conviene tener presente que una <span class="math inline">\(K\)</span> elevada no siempre refleja un fermento lento; puede ser consecuencia de una alta capacidad tampón de la leche (por concentración mediante ultrafiltración, alto contenido en caseína o calcio coloidal elevado), que frena el descenso de pH con independencia de la actividad bacteriana <span class="citation" data-cites="McSweeney2007 Mietton1994">(<a href="#ref-McSweeney2007" role="doc-biblioref">McSweeney, 2007</a>; <a href="#ref-Mietton1994" role="doc-biblioref">Mietton et&nbsp;al., 1994</a>)</span>. Distinguir ambas causas requiere comparar <span class="math inline">\(K\)</span> con la tasa de producción de ácido láctico, no solo con el pH.</p>
+<p><strong><span class="math inline">\(K\)</span></strong> (a veces referido como <span class="math inline">\(pH_{fin}\)</span>) es el pH final al que converge la curva: la asíntota inferior, el pH al que llegará la cuajada al término de la acidificación activa. Indica hasta dónde llega la acidificación y condiciona el comportamiento del queso en maduración, pero no determina por sí solo la mineralización, que depende del pH de la cuajada mientras sale el suero. En determinadas tecnologías de pasta prensada, K entre 5,25 y 5,35 indica una acidificación correcta; por encima de 5,35, acidificación incompleta; por debajo de 5,25, sobreacidificación. En otras tecnologías, estos valores pueden cambiar, pero la interpretación respecto a los valores de referencia es similar. Una <span class="math inline">\(K\)</span> anormalmente alta acompañada de <span class="math inline">\(V_{max}\)</span> baja es una señal de alerta: puede indicar bloqueo del fermento por fagos, inhibidores en la leche (antibióticos, residuos de detergentes) o competencia con flora contaminante. Conviene tener presente que una <span class="math inline">\(K\)</span> elevada no siempre refleja un fermento lento; puede ser consecuencia de una alta capacidad tampón de la leche (por concentración mediante ultrafiltración, alto contenido en caseína o calcio coloidal elevado), que frena el descenso de pH con independencia de la actividad bacteriana <span class="citation" data-cites="McSweeney2007 Mietton1994">(<a href="#ref-McSweeney2007" role="doc-biblioref">McSweeney, 2007</a>; <a href="#ref-Mietton1994" role="doc-biblioref">Mietton et&nbsp;al., 1994</a>)</span>. Distinguir ambas causas requiere comparar <span class="math inline">\(K\)</span> con la tasa de producción de ácido láctico, no solo con el pH.</p>
 <p><strong><span class="math inline">\(t_i\)</span></strong>(también referido en la bibliografía como <span class="math inline">\(t_0\)</span> o <span class="math inline">\(x_0\)</span>) es el tiempo en que ocurre la máxima velocidad de descenso: el punto de inflexión de la sigmoide. En el modelo logístico, este punto se sitúa exactamente al 50% del descenso total, es decir, cuando <span class="math inline">\(pH(tᵢ) = K + (A − K)/2\)</span>. Es el parámetro más útil para la planificación del proceso: anticipa cuándo llegará la fase de máxima actividad bacteriana y permite programar el moldeo, el prensado y la entrada en salmuera con criterio.</p>
 <p><strong><span class="math inline">\(r\)</span></strong> controla la pendiente general de la curva,es decir, la brusquedad del descenso. Una <span class="math inline">\(r\)</span> alta produce una curva muy inclinada que indica un descenso muy rápido; una <span class="math inline">\(r\)</span> baja, una caída lenta y prolongada.</p>
 <p>De <span class="math inline">\(r\)</span> se deriva el parámetro más útil para comparar fabricaciones: <strong><span class="math inline">\(V_{max}\)</span></strong>, la velocidad máxima de descenso del pH, que es la velocidad en el punto de inflexión <span class="math inline">\(t_i\)</span>. En el modelo logístico, la expresión es especialmente sencilla:</p>
@@ -269,7 +270,7 @@ window.Quarto = {
 <figcaption>Curva de acidificación con el modelo logístico estándar. Las dos curvas ilustran el contraste entre una acidificación rápida (azul, r = 0,75 h⁻¹, Vmax = 0,30 pH/h, tᵢ = 6 h) y una lenta (roja, r = 0,50 h⁻¹, Vmax = 0,20 pH/h, tᵢ = 10 h). Ambas alcanzan el mismo pH final (K = 5,20) y su punto de inflexión se sitúa exactamente al 50% del descenso total.</figcaption>
 </figure>
 </div>
-<p>Las dos curvas alcanzan el mismo <span class="math inline">\(K\)</span> (5,20), el mismo grado total de desmineralización al final del proceso. Lo que difiere es el tiempo que la cuajada pasa a cada pH intermedio durante el recorrido. El punto de inflexión se sitúa exactamente al 50% del descenso total, una restricción intrínseca del modelo logístico.</p>
+<p>Las dos curvas alcanzan el mismo <span class="math inline">\(K\)</span> (5,20), pero difieren en el tiempo que la cuajada pasa a cada pH intermedio. Con el mismo desuerado, la cuajada de la curva rápida tendrá un pH más bajo mientras sale el suero, y el queso quedará más desmineralizado aunque el pH final sea el mismo. El punto de inflexión se sitúa exactamente al 50% del descenso total, una restricción intrínseca del modelo logístico.</p>
 </section>
 <section id="el-modelo-de-gompertz-la-misma-parsimonia-otra-posición-de-inflexión" class="level3">
 <h3 class="anchored" data-anchor-id="el-modelo-de-gompertz-la-misma-parsimonia-otra-posición-de-inflexión">El modelo de Gompertz: la misma parsimonia, otra posición de inflexión</h3>
@@ -344,23 +345,23 @@ window.Quarto = {
 <p>La velocidad máxima de acidificación <span class="math inline">\(V_{max}\)</span> se calculó numéricamente como el máximo de la derivada discreta <span class="math display">\[V_{max}=-\frac{dpH}{dt}\]</span> sobre una secuencia de 1000 puntos equiespaciados dentro del intervalo de ajuste, aplicada sobre la curva ajustada de cada modelo. Este enfoque, aunque introduce un error de discretización de orden <span class="math inline">\(O(h) ≈ 10⁻³\)</span> unidades de <span class="math inline">\(pH·h⁻¹\)</span>, garantiza comparabilidad entre modelos: en Gompertz y Logística el resultado es equivalente a la expresión analítica exacta (<span class="math inline">\(r \cdot (A-K)/e\)</span> y <span class="math inline">\(r \cdot (A-K)/4\)</span>, respectivamente); en Richards, <span class="math inline">\(V_{max}\)</span> depende además del parámetro <span class="math inline">\(\nu\)</span>.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="opmvrpmnsk" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#opmvrpmnsk table {
+<div id="aotuhewbfj" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#aotuhewbfj table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#opmvrpmnsk thead, #opmvrpmnsk tbody, #opmvrpmnsk tfoot, #opmvrpmnsk tr, #opmvrpmnsk td, #opmvrpmnsk th {
+#aotuhewbfj thead, #aotuhewbfj tbody, #aotuhewbfj tfoot, #aotuhewbfj tr, #aotuhewbfj td, #aotuhewbfj th {
   border-style: none;
 }
 
-#opmvrpmnsk p {
+#aotuhewbfj p {
   margin: 0;
   padding: 0;
 }
 
-#opmvrpmnsk .gt_table {
+#aotuhewbfj .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -386,12 +387,12 @@ window.Quarto = {
   border-left-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_caption {
+#aotuhewbfj .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#opmvrpmnsk .gt_title {
+#aotuhewbfj .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -403,7 +404,7 @@ window.Quarto = {
   border-bottom-width: 0;
 }
 
-#opmvrpmnsk .gt_subtitle {
+#aotuhewbfj .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -415,7 +416,7 @@ window.Quarto = {
   border-top-width: 0;
 }
 
-#opmvrpmnsk .gt_heading {
+#aotuhewbfj .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -427,13 +428,13 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_bottom_border {
+#aotuhewbfj .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_col_headings {
+#aotuhewbfj .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -448,7 +449,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_col_heading {
+#aotuhewbfj .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -468,7 +469,7 @@ window.Quarto = {
   overflow-x: hidden;
 }
 
-#opmvrpmnsk .gt_column_spanner_outer {
+#aotuhewbfj .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -480,15 +481,15 @@ window.Quarto = {
   padding-right: 4px;
 }
 
-#opmvrpmnsk .gt_column_spanner_outer:first-child {
+#aotuhewbfj .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#opmvrpmnsk .gt_column_spanner_outer:last-child {
+#aotuhewbfj .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#opmvrpmnsk .gt_column_spanner {
+#aotuhewbfj .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -500,11 +501,11 @@ window.Quarto = {
   width: 100%;
 }
 
-#opmvrpmnsk .gt_spanner_row {
+#aotuhewbfj .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#opmvrpmnsk .gt_group_heading {
+#aotuhewbfj .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -530,7 +531,7 @@ window.Quarto = {
   text-align: left;
 }
 
-#opmvrpmnsk .gt_empty_group_heading {
+#aotuhewbfj .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -545,15 +546,15 @@ window.Quarto = {
   vertical-align: middle;
 }
 
-#opmvrpmnsk .gt_from_md > :first-child {
+#aotuhewbfj .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#opmvrpmnsk .gt_from_md > :last-child {
+#aotuhewbfj .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#opmvrpmnsk .gt_row {
+#aotuhewbfj .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -572,7 +573,7 @@ window.Quarto = {
   overflow-x: hidden;
 }
 
-#opmvrpmnsk .gt_stub {
+#aotuhewbfj .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -585,7 +586,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#opmvrpmnsk .gt_stub_row_group {
+#aotuhewbfj .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -599,15 +600,15 @@ window.Quarto = {
   vertical-align: top;
 }
 
-#opmvrpmnsk .gt_row_group_first td {
+#aotuhewbfj .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#opmvrpmnsk .gt_row_group_first th {
+#aotuhewbfj .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#opmvrpmnsk .gt_summary_row {
+#aotuhewbfj .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -617,16 +618,16 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#opmvrpmnsk .gt_first_summary_row {
+#aotuhewbfj .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_first_summary_row.thick {
+#aotuhewbfj .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#opmvrpmnsk .gt_last_summary_row {
+#aotuhewbfj .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -636,7 +637,7 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_grand_summary_row {
+#aotuhewbfj .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -646,7 +647,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#opmvrpmnsk .gt_first_grand_summary_row {
+#aotuhewbfj .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -656,7 +657,7 @@ window.Quarto = {
   border-top-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_last_grand_summary_row_top {
+#aotuhewbfj .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -666,11 +667,11 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_striped {
+#aotuhewbfj .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#opmvrpmnsk .gt_table_body {
+#aotuhewbfj .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -679,7 +680,7 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_footnotes {
+#aotuhewbfj .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -693,7 +694,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_footnote {
+#aotuhewbfj .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -702,7 +703,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#opmvrpmnsk .gt_sourcenotes {
+#aotuhewbfj .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -716,7 +717,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#opmvrpmnsk .gt_sourcenote {
+#aotuhewbfj .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -724,72 +725,72 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#opmvrpmnsk .gt_left {
+#aotuhewbfj .gt_left {
   text-align: left;
 }
 
-#opmvrpmnsk .gt_center {
+#aotuhewbfj .gt_center {
   text-align: center;
 }
 
-#opmvrpmnsk .gt_right {
+#aotuhewbfj .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#opmvrpmnsk .gt_font_normal {
+#aotuhewbfj .gt_font_normal {
   font-weight: normal;
 }
 
-#opmvrpmnsk .gt_font_bold {
+#aotuhewbfj .gt_font_bold {
   font-weight: bold;
 }
 
-#opmvrpmnsk .gt_font_italic {
+#aotuhewbfj .gt_font_italic {
   font-style: italic;
 }
 
-#opmvrpmnsk .gt_super {
+#aotuhewbfj .gt_super {
   font-size: 65%;
 }
 
-#opmvrpmnsk .gt_footnote_marks {
+#aotuhewbfj .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#opmvrpmnsk .gt_asterisk {
+#aotuhewbfj .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#opmvrpmnsk .gt_indent_1 {
+#aotuhewbfj .gt_indent_1 {
   text-indent: 5px;
 }
 
-#opmvrpmnsk .gt_indent_2 {
+#aotuhewbfj .gt_indent_2 {
   text-indent: 10px;
 }
 
-#opmvrpmnsk .gt_indent_3 {
+#aotuhewbfj .gt_indent_3 {
   text-indent: 15px;
 }
 
-#opmvrpmnsk .gt_indent_4 {
+#aotuhewbfj .gt_indent_4 {
   text-indent: 20px;
 }
 
-#opmvrpmnsk .gt_indent_5 {
+#aotuhewbfj .gt_indent_5 {
   text-indent: 25px;
 }
 
-#opmvrpmnsk .katex-display {
+#aotuhewbfj .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#opmvrpmnsk div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#aotuhewbfj div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1100,17 +1101,17 @@ Calidad de ajuste
 <h3 class="anchored" data-anchor-id="la-hoja-de-parámetros-como-herramienta-de-gestión">La hoja de parámetros como herramienta de gestión</h3>
 <p>El valor más inmediato de modelizar la acidificación no está en la elegancia matemática sino en lo que permite hacer después: reducir una curva entera a cuatro o cinco números con significado tecnológico preciso y registrarlos en la hoja de datos de fabricación junto al resto de variables del lote.</p>
 <p>Cada fabricación queda así caracterizada por su <span class="math inline">\(A\)</span>, su <span class="math inline">\(K\)</span>, su <span class="math inline">\(t_i\)</span> y su <span class="math inline">\(V_{max}\)</span>. Acumulados a lo largo de meses y años, esos registros permiten construir algo que en la quesería industrial rara vez existe de forma explícita: un histórico cuantitativo del comportamiento del fermento en las condiciones reales de planta. Con ese histórico se puede hacer análisis de tendencias (¿está cambiando lentamente la velocidad de acidificación?), detección de anomalías (¿por qué este lote tiene una <span class="math inline">\(K\)</span> 0,15 unidades más alta que la media?) y, sobre todo, correlación con otras variables de proceso y de producto.</p>
-<p>La extensión más directa de ese registro es establecer la relación entre los parámetros de acidificación y las características organolépticas del queso, sobre todo textura, pero también sabor. <span class="math inline">\(K\)</span> es el determinante principal de la desmineralización total: dos lotes con <span class="math inline">\(K\)</span> distinto producirán quesos con grados de mineralización diferentes y, con ellos, texturas distintas <span class="citation" data-cites="Fox2017 Lucey1993">(<a href="#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>; <a href="#ref-Lucey1993" role="doc-biblioref">Lucey &amp; Fox, 1993</a>)</span>. El papel de <span class="math inline">\(r\)</span> y <span class="math inline">\(V_{max}\)</span> sobre la textura opera a través de la cinética de desmineralización durante el proceso, afectando al estado de la cuajada en momentos tecnológicos clave como el moldeo o el prensado, y también, en la medida en que <span class="math inline">\(r\)</span> influye sobre el equilibrio entre actividad acidificante y poder tampón, puede modular ligeramente <span class="math inline">\(K\)</span>. Cuantificar estas relaciones (construir modelos que predigan la elasticidad o la cremosidad de la pasta a partir de los parámetros de acidificación) es un objetivo alcanzable con datos de planta suficientemente sistemáticos, y que conecta el análisis cinético con la evaluación sensorial de forma directa.</p>
-<p>De ahí se sigue la definición de <strong>límites operativos para la curva de acidificación</strong>: no solo un rango aceptable para <span class="math inline">\(K\)</span>, sino también umbrales para <span class="math inline">\(V_{max}\)</span> (acidificaciones demasiado lentas comprometen la seguridad; demasiado rápidas comprometen la textura), una ventana para <span class="math inline">\(t_i\)</span> compatible con la planificación del moldeo, y un valor de <span class="math inline">\(A\)</span> que refleje la calidad estándar de la leche de entrada. Esos límites constituyen la especificación cuantitativa del proceso de acidificación, y son la base de un sistema de control real, no de un simple registro post hoc.</p>
+<p>La extensión más directa de ese registro es relacionar la acidificación con las características del queso, sobre todo la textura. Para eso no bastan los parámetros de la curva: hay que registrar también el ritmo del desuerado y, sobre todo, el pH de la cuajada en los momentos en que sale el suero (desuerado en cuba, moldeo, prensado y desmoldeo). El modelo ajustado permite estimar el pH en cualquiera de esos momentos, aunque no se haya medido. Con datos de planta suficientemente sistemáticos se puede estudiar la relación entre esos valores, el calcio del queso y la evaluación sensorial.</p>
+<p>De ahí se sigue la definición de <strong>límites operativos para la curva de acidificación</strong>: no solo un rango aceptable para <span class="math inline">\(K\)</span>, sino también umbrales para <span class="math inline">\(V_{max}\)</span> (una acidificación demasiado lenta compromete la seguridad; una demasiado rápida respecto al desuerado da una cuajada más desmineralizada de lo previsto), una ventana para <span class="math inline">\(t_i\)</span> compatible con la planificación del moldeo, y un valor de <span class="math inline">\(A\)</span> que refleje la calidad estándar de la leche de entrada. Esos límites constituyen la especificación cuantitativa del proceso de acidificación, y son la base de un sistema de control real, no de un simple registro post hoc.</p>
 </section>
 <section id="sustitución-de-cepas-cómo-mantener-el-mismo-perfil-de-acidificación" class="level3">
 <h3 class="anchored" data-anchor-id="sustitución-de-cepas-cómo-mantener-el-mismo-perfil-de-acidificación">Sustitución de cepas: cómo mantener el mismo perfil de acidificación</h3>
 <p>Uno de los escenarios donde estos modelos resultan más útiles en la práctica es la sustitución de un cultivo por otro, ya sea por cambio de proveedor, por problemas de suministro, por retirada de un producto del mercado, o por la búsqueda de una optimización económica. La pregunta que el quesero necesita responder es: ¿produce el nuevo fermento el mismo perfil de acidificación que el anterior en mis condiciones de trabajo?</p>
 <p>La respuesta intuitiva suele ser comparar los pH a puntos fijos del proceso: a las 4 horas, a las 8 horas, al final del prensado. Esa comparación es útil pero incompleta: dos curvas pueden coincidir en esos puntos y diferir significativamente en la forma de la transición. El enfoque correcto es ajustar el modelo a ambas cepas en condiciones equivalentes y comparar los parámetros directamente.</p>
 <p>La comparación relevante opera en tres niveles:</p>
-<p><strong><span class="math inline">\(K\)</span></strong> es el criterio primario. Si el nuevo fermento produce una <span class="math inline">\(K\)</span> significativamente distinta a la del fermento de referencia en las mismas condiciones de temperatura y dosis, el queso resultante tendrá un grado de desmineralización diferente y, con él, una textura diferente. Una diferencia de 0,1–0,2 unidades en <span class="math inline">\(K\)</span> es tecnológicamente relevante. Este parámetro es el más difícil de compensar porque depende de las características metabólicas intrínsecas de la cepa.</p>
-<p><strong><span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span></strong> determinan si el nuevo fermento es compatible con la planificación del proceso. Un fermento que alcanza su máxima actividad dos horas más tarde que el anterior desincroniza el moldeo con la actividad bacteriana. Estos parámetros son más manejables que <span class="math inline">\(K\)</span>: <span class="math inline">\(t_i\)</span> puede desplazarse ajustando la temperatura de cuba o la dosis de inoculación; <span class="math inline">\(V_{max}\)</span> puede modularse dentro de ciertos límites con la temperatura. Más difícil de corregir es <span class="math inline">\(\nu\)</span>, la forma de la curva, que depende sobre todo de la cepa, aunque también varía con la temperatura.</p>
-<p><strong><span class="math inline">\(\nu\)</span></strong> (si se trabaja con Richards) añade una dimensión adicional: la forma de la transición. Dos cepas con <span class="math inline">\(K\)</span>, <span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span> similares pero ν muy distintos producen dinámicas de desmineralización diferentes porque el tiempo que la cuajada pasa en cada rango de pH no es el mismo. Es un nivel de análisis que solo es accesible con datos suficientemente densos, pero que puede explicar diferencias organolépticas que los parámetros básicos no capturan.</p>
+<p><strong><span class="math inline">\(K\)</span></strong> es el criterio primario. Si el nuevo fermento produce una <span class="math inline">\(K\)</span> significativamente distinta a la del fermento de referencia en las mismas condiciones de temperatura y dosis, el queso tendrá otro pH final y evolucionará de otra forma en la maduración. Una diferencia de 0,1–0,2 unidades en <span class="math inline">\(K\)</span> es tecnológicamente relevante. Este parámetro es el más difícil de compensar porque depende de las características metabólicas intrínsecas de la cepa.</p>
+<p><strong><span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span></strong> determinan si el nuevo fermento es compatible con la planificación del proceso y qué pH tendrá la cuajada mientras sale el suero, que es lo que condiciona la mineralización del queso. Un fermento que alcanza su máxima actividad dos horas más tarde que el anterior desincroniza la acidificación y el desuerado. Estos parámetros son más manejables que <span class="math inline">\(K\)</span>: <span class="math inline">\(t_i\)</span> puede desplazarse ajustando la temperatura de cuba o la dosis de inoculación; <span class="math inline">\(V_{max}\)</span> puede modularse dentro de ciertos límites con la temperatura. Más difícil de corregir es <span class="math inline">\(\nu\)</span>, la forma de la curva, que depende sobre todo de la cepa, aunque también varía con la temperatura.</p>
+<p><strong><span class="math inline">\(\nu\)</span></strong> (si se trabaja con Richards) añade una dimensión adicional: la forma de la transición. Dos cepas con <span class="math inline">\(K\)</span>, <span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span> similares pero ν muy distintos pasan un tiempo distinto en cada intervalo de pH, de modo que el pH durante el desuerado puede no ser el mismo. Es un nivel de análisis que solo es accesible con datos suficientemente densos.</p>
 <p>El procedimiento práctico para una sustitución controlada sería: realizar un mínimo de tres fabricaciones paralelas con el fermento de referencia y el candidato a sustituto, en condiciones idénticas de temperatura, dosis y leche de partida; ajustar el modelo elegido a cada curva; comparar los parámetros con sus intervalos de confianza. Si <span class="math inline">\(K\)</span> coincide dentro del margen de variabilidad habitual del proceso, que el histórico de datos permite conocer, y <span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span> son compatibles con la planificación existente, la sustitución es tecnológicamente segura.</p>
 <p>Este mismo enfoque es aplicable al cambio de formato de fermento: de liofilizado a congelado, de inoculación directa (DVS) a fermento madre, donde las diferencias no están en la cepa sino en el estado fisiológico de los microorganismos en el momento de la inoculación, lo que afecta fundamentalmente al <span class="math inline">\(t_i\)</span> y al arranque de la curva. Los cultivos DVS presentan con frecuencia una fase de latencia inicial al añadirse a la leche que no existe en el fermento madre activo, lo que se traduce en un <span class="math inline">\(t_i\)</span> sistemáticamente más tardío para la misma cepa en formato concentrado <span class="citation" data-cites="McSweeney2007">(<a href="#ref-McSweeney2007" role="doc-biblioref">McSweeney, 2007</a>)</span>; el modelo lo captura directamente y permite cuantificar esa diferencia antes de decidir si es tecnológicamente aceptable.</p>
 </section>
@@ -1133,6 +1134,9 @@ Buchanan, R. L., Whiting, R. C., &amp; Damert, W. C. (1997). When is simple good
 <div id="ref-Dey2025" class="csl-entry" role="listitem">
 Dey, D., Mukherjee, D., Ghosh, P., &amp; Chakravortty, D. (2025). Thirty years of the <span>B</span>aranyi and <span>R</span>oberts model: Predictions, precautions, risk assessment, and beyond. <em>Journal of Biosciences</em>, <em>50</em>, 65. <a href="https://doi.org/10.1007/s12038-025-00516-4">https://doi.org/10.1007/s12038-025-00516-4</a>
 </div>
+<div id="ref-Fagan2017" class="csl-entry" role="listitem">
+Fagan, C. C., O’Callaghan, D. J., Mateo, M. J., &amp; Dejmek, P. (2017). The syneresis of rennet-coagulated curd. En P. L. H. McSweeney, P. F. Fox, P. D. Cotter, &amp; D. W. Everett (Eds.), <em>Cheese: Chemistry, Physics and Microbiology</em> (4.ª ed., pp. 145-177). Academic Press. <a href="https://doi.org/10.1016/B978-0-12-417012-4.00006-5">https://doi.org/10.1016/B978-0-12-417012-4.00006-5</a>
+</div>
 <div id="ref-Fox2017" class="csl-entry" role="listitem">
 Fox, P. F., Guinee, T. P., Cogan, T. M., &amp; McSweeney, P. L. H. (2017). <em>Fundamentals of Cheese Science</em> (2.ª ed.). Springer.
 </div>
@@ -1148,9 +1152,6 @@ McSweeney, P. L. H. (Ed.). (2007). <em>Cheese Problems Solved</em>. Woodhead Pub
 <div id="ref-Mietton1994" class="csl-entry" role="listitem">
 Mietton, B., Desmazeaud, M., Roissart, H. de, &amp; Weber, F. (1994). La transformation du lait en fromage. En H. de Roissart &amp; F. M. Luquet (Eds.), <em>Bactéries lactiques. Aspects fondamentaux et technologiques</em> (IV-3). Lorica.
 </div>
-<div id="ref-OMahony2005" class="csl-entry" role="listitem">
-O’Mahony, J. A., Lucey, J. A., &amp; McSweeney, P. L. H. (2005). Chymosin-mediated proteolysis, calcium solubilisation and texture development during the ripening of <span>C</span>heddar cheese. <em>Journal of Dairy Science</em>, <em>88</em>(8), 3101-3114.
-</div>
 <div id="ref-wikipedia_funcion_logistica" class="csl-entry" role="listitem">
 Wikipedia contributors. (2026a). <em>Función logística</em>. <a href="https://es.wikipedia.org/wiki/Funci%C3%B3n_log%C3%ADstica" class="uri">https://es.wikipedia.org/wiki/Funci%C3%B3n_log%C3%ADstica</a>.
 </div>
@@ -1165,7 +1166,7 @@ Zwietering, M. H., Jongenburger, I., Rombouts, F. M., &amp; Riet, K. van ’t. (
 <p><em>Los datos de cepas Danisco/IFF proceden de la digitalización de las curvas publicadas por Gaüzère (2012). El código R está disponible. Cualquier comentario técnico o corrección es bienvenido.</em></p>
 <section id="nota-de-revisión-diciembre-de-2026" class="level4">
 <h4 class="anchored" data-anchor-id="nota-de-revisión-diciembre-de-2026">Nota de revisión (diciembre de 2026)</h4>
-<p>Se han corregido las temperaturas asignadas a las tres curvas de la cepa MA11, que estaban intercambiadas, según la leyenda de la fuente original, y los valores de <span class="math inline">\(V_{max}\)</span> citados en el texto. Se ha retirado el modelo de Baranyi, que aplicado al pH equivale a una logística desplazada, y en su lugar se describe el efecto de la dosis con el modelo logístico.</p>
+<p>Se han corregido las temperaturas asignadas a las tres curvas de la cepa MA11, que estaban intercambiadas, según la leyenda de la fuente original, y los valores de <span class="math inline">\(V_{max}\)</span> citados en el texto. Se ha retirado el modelo de Baranyi, que aplicado al pH equivale a una logística desplazada, y en su lugar se describe el efecto de la dosis con el modelo logístico. También se ha corregido la relación entre la curva de acidificación y la mineralización del queso, que depende del pH de la cuajada mientras sale el suero y no solo del pH final.</p>
 </section>
 <section id="nota" class="level4">
 <h4 class="anchored" data-anchor-id="nota">Nota</h4>
