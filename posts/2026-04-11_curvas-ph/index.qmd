@@ -31,7 +31,7 @@ El primero es la **desmineralización de la cuajada**. A medida que el pH descie
 
 El segundo proceso es el **control microbiológico**. La caída de pH es la barrera primaria contra patógenos como *Listeria monocytogenes*, *Staphylococcus aureus* o coliformes. La velocidad con que se alcanza el pH inhibidor es tan importante como el pH final: un arranque lento da tiempo a que la flora indeseable se establezca antes de que la acidez la frene [@Mietton1994]. Esto crea un dilema real entre textura y seguridad que analizaré más adelante.
 
-El tercero es la **regulación de enzimas proteolíticas**. La quimosina residual del cuajo, la plasmina de la leche y las enzimas microbianas tienen actividades muy dependientes del pH. El perfil de acidificación determina en buena medida qué proteólisis ocurrirá durante la maduración, y con ella el desarrollo del sabor y la textura a largo plazo; por debajo de pH 5 la actividad proteolítica de estas enzimas se ralentiza, al alejarse de su óptimo de actividad, y sólo se produce en el caso de los azules o pastas blandas como resultado de la acción del *Penicillium* (sea *P. camemberti* o *P. roqueforti*). En esos casos, la proteólisis inducida por el hongo hace remontar el pH como consecuencia de la liberacion de amonio, y lo sitúa en el óptimo de actuación del resto de enzimas.
+El tercero es la **regulación de enzimas proteolíticas**. La quimosina residual del cuajo, la plasmina de la leche y las enzimas microbianas tienen actividades muy dependientes del pH. El perfil de acidificación determina en buena medida qué proteólisis ocurrirá durante la maduración, y con ella el desarrollo del sabor y la textura a largo plazo; por debajo de pH 5 la actividad proteolítica de estas enzimas se ralentiza, al alejarse de su óptimo de actividad, y solo se produce en el caso de los azules o pastas blandas como resultado de la acción del *Penicillium* (sea *P. camemberti* o *P. roqueforti*). En esos casos, la proteólisis inducida por el hongo hace remontar el pH como consecuencia de la liberación de amonio, y lo sitúa en el óptimo de actuación del resto de enzimas.
 
 Para conocer y dominar el proceso es preciso conocer la curva entera, no solo el pH final. El ajuste del modelo a los datos experimentales permite estimar los parámetros de la curva a partir de los datos reales, lo que permite a su vez caracterizar la curva completa con pocos valores.
 
@@ -41,7 +41,7 @@ El descenso de pH durante la acidificación tiene una forma característica: arr
 
 Los modelos sigmoidales [@wikipedia_logistic_function] parametrizan esa curva con un número reducido de parámetros, cada uno con interpretación directa en términos de proceso. Hay una familia de modelos relacionados entre sí por complejidad creciente. Los tres más utilizados en microbiología predictiva y tecnología quesera son la **logística estándar** [@wikipedia_funcion_logistica], el **modelo de Gompertz** y el **modelo de Richards**. Los tres comparten los parámetros de escala — pH inicial, pH final, tiempo de inflexión, velocidad máxima — pero difieren en cómo sitúan el punto de inflexión de la curva y en cuánta libertad dan al ajuste para adaptarse a la asimetría real de los datos. 
 
-Existe un cuarto modelo, el de **Baranyi** [@Baranyi1994], que incorpora una fase de latencia explícita en el arranque; sin embargo, su parámetro adicional solo es estimable con datos densos en la zona de pH inicial plana, cobertura que raramente se alcanza con el protocolo habitual de medida en producción. En esta zona inicial es necesario recoger muchas medidas de pH cuando apenas ha arrancado la acidificación y las diferencias de valor están en el límite de lo detectable por el pHmetro, lo que hace que la precisión analítica del instrumento de medida pueda condicionar los resultados. Además, el modelo de Baranyi es sensible al número y distribución de los datos: en comparaciones directas con otros modelos, no converge o requiere fijar parámetros cuando los datos son escasos o mal distribuidos [@Buchanan1997].
+La fase de latencia, el tiempo que tarda el fermento en arrancar, no necesita un modelo aparte. El modelo de Baranyi [@Baranyi1994], concebido para curvas de crecimiento, la incorpora de forma explícita, pero al aplicarlo al descenso de pH se reduce algebraicamente a una logística desplazada en el tiempo. Por eso aquí se describe con la propia logística, como veremos al tratar el efecto de la dosis.
 
 ### La logística estándar: cuatro parámetros, inflexión al 50%
 
@@ -81,11 +81,11 @@ La expresión de Vmax en Gompertz incorpora el factor $1/e$:
 
 $$V_{max} = \frac{r \cdot (A - K)}{e}$$
 
-Una advertencia importante de comparabilidad: **$r$ y $V_´max} no son comparables directamente entre modelos**. Para los mismos datos, la logística estima siempre un $r$ mayor que Gompertz ($r_{logística} ≈ 1,5–1,7 × r_{Gompertz}$), porque ambos parámetros tienen escalas internas distintas. $K$, en cambio, es prácticamente idéntico entre modelos para los mismos datos: diferencias de 0,01–0,02 unidades, tecnológicamente irrelevantes. $K$ puede compararse libremente entre modelos; $r$ y $V_{max}$, no.
+Una advertencia importante de comparabilidad: **$r$ no es comparable directamente entre modelos**. Para los mismos datos, la logística estima un $r$ mayor que Gompertz (entre 1,4 y 2 veces en las curvas que veremos más adelante), porque la escala interna del parámetro es distinta. $K$ tiene el mismo significado en todos los modelos, pero su valor ajustado tampoco es idéntico: en esas mismas curvas, la diferencia entre ambos es de 0,04 a 0,13 unidades. Para comparar fabricaciones hay que usar siempre el mismo modelo.
 
 ![Curva de acidificación — modelo de Gompertz. El punto de inflexión ocurre en $t_i$ pero en ese instante se ha completado el 63,2% del descenso total (línea de puntos). La asimetría es la inversa al perfil biológico habitual de las cepas lácticas.](imagenes/02-mod-gompertz.png)
 
-Comparando ambas figuras, la diferencia de asimetría es visible: la curva de Gompertz tiene una fase inicial más plana y concentra la caída en la segunda mitad del descenso. En muchas cepas lácticas ese perfil no describe bien la realidad — el fermento alcanza su máxima actividad relativamente pronto, con una caída inicial rápida seguida de una larga cola. Esa asimetría inversa es exactamente lo que Gompertz no puede representar, porque la proporción del 63,2% completada en $t_i$ es una constante matemática intrínseca al modelo, no un parámetro ajustable.
+Comparando ambas figuras, la diferencia de asimetría es visible: la curva de Gompertz tiene una fase inicial más plana y concentra la caída en la segunda mitad del descenso. En muchas cepas lácticas ese perfil no describe bien la realidad — el fermento alcanza su máxima actividad relativamente pronto, con una caída inicial rápida seguida de una larga cola. Esa asimetría es exactamente lo que Gompertz no puede representar, porque la proporción del 63,2% completada en $t_i$ es una constante matemática intrínseca al modelo, no un parámetro ajustable.
 
 Gompertz lleva más de tres décadas siendo el estándar en microbiología predictiva desde el trabajo fundacional de Zwietering et al. (1990) [@Zwietering1990], pero conviene precisar el contexto: esa literatura lo aplica a curvas de **crecimiento** bacteriano, que tienen una dinámica opuesta a la acidificación: fase lag larga, aceleración tardía y autolimitación brusca al agotar el sustrato. Esa forma, con el 63,2% del recorrido completado en $t_i$, describe bien el crecimiento pero no la acidificación láctica, donde el fermento arranca con actividad alta y se frena de forma progresiva. Los datos de ajuste de las cepas Danisco/IFF, que veremos más adelante, confirman empíricamente que la logística supera a Gompertz en cinco de los seis casos con los mismos cuatro parámetros.
 
@@ -97,75 +97,51 @@ $$\text{pH}(t) = K + (A - K) \cdot \bigl(1 + \nu \cdot \exp\!\bigl(r \cdot (t - 
 
 En esta parametrización, **$t_i$ es siempre el tiempo en el que ocurre la máxima velocidad de descenso**, independientemente de $\nu$ — es un parámetro con significado biológico directo y observable en el gráfico antes de ajustar el modelo. Lo que $\nu$ controla es la fracción del descenso total completada en ese instante, es decir, la asimetría de la curva a cada lado de $t_i$:
 
-- **$\nu → 0$**: el modelo converge a Gompertz. En $t_i$ se ha completado el 63,2% del descenso. La curva tiene arranque lento y caída concentrada en la segunda mitad; la mayor parte del descenso ocurre *después* del momento de máxima velocidad.
+- **$\nu → 0$**: el modelo converge a Gompertz. En $t_i$ se ha completado el 63,2% del descenso. La curva tiene un arranque lento y un final brusco; la mayor parte del descenso ocurre *antes* del momento de máxima velocidad.
 - **$\nu = 1$**: la expresión se reduce a la logística estándar. En $t_i$ se ha completado el 50%. La curva es simétrica.
-- **$\nu > 1$**: en $t_i$ se ha completado menos del 50% del descenso. La curva tiene arranque rápido y una larga cola de inhibición — la mayor parte del descenso ocurre *antes* del momento de máxima velocidad.
+- **$\nu > 1$**: en $t_i$ se ha completado menos del 50% del descenso. La curva tiene un arranque rápido y una larga cola de inhibición; la mayor parte del descenso ocurre *después* del momento de máxima velocidad.
 
 Ese tercer perfil ($\nu > 1$) describe la estrategia metabólica más habitual en cepas lácticas: acidificación agresiva inicial que se frena progresivamente por acumulación de lactato e inhibición por pH. Gompertz asume el perfil opuesto para todas las cepas, sin posibilidad de corrección.
 
-Es importante distinguir qué controla cada parámetro y qué variables de proceso pueden modificarlo. **$r$ y $t_i$** son sensibles a las condiciones de trabajo: aumentar la temperatura de cuba incrementa $r$, lo que adelanta $t_i$ y eleva $V_{max}$. La dosis de inoculación actúa de forma diferente y más compleja. 
+Es importante distinguir qué controla cada parámetro y qué variables de proceso pueden modificarlo. **$r$ y $t_i$** son sensibles a las condiciones de trabajo: hasta el óptimo de la cepa, aumentar la temperatura de cuba incrementa $r$, lo que adelanta $t_i$ y eleva $V_{max}$; por encima del óptimo, la acidificación se frena. La dosis de inoculación actúa de otra forma, que se describe en el apartado siguiente con el modelo logístico. 
 
-Lo que la observación empírica muestra [@Mietton1994] es que la $V_{max}$ (la pendiente máxima en $t_i$) se mantiene aproximadamente constante al variar la dosis para la misma cepa y temperatura: doblar la dosis equivale a ganar aproximadamente un tiempo de generación bacteriana, adelantando el momento de máxima actividad sin modificar su intensidad. 
+**$\nu$** caracteriza la asimetría de la curva y depende sobre todo de la cepa: en los datos que veremos más adelante, el fermento mesófilo da valores entre 0,36 y 1,45 y el termófilo, entre 3,3 y 6,5, sin solaparse. Pero no es independiente de las condiciones de proceso: dentro de cada cepa varía con la temperatura, de modo que dos lotes del mismo fermento a distinta temperatura no tienen necesariamente un $\nu$ similar. Dos cepas distintas con el mismo $t_i$ y la misma $V_{max}$ pueden tener $\nu$ muy distintos, y la cuajada pasará entonces un tiempo diferente en cada intervalo de pH.
 
-Este comportamiento tiene respaldo en la literatura de microbiología predictiva: en comparaciones directas entre modelos ajustados a distintas concentraciones de inóculo, la tasa de crecimiento intrínseca de la cepa (el parámetro $r$ en nuestro contexto, que juega el papel análogo al $\mu$ de la literatura de crecimiento bacteriano [@Buchanan1997] aunque aplicado a un proceso de descenso en lugar de crecimiento) permanece aproximadamente constante, mientras que la duración de la fase de latencia disminuye al aumentar la concentración del inóculo. La dosis también puede afectar a $K$: una mayor concentración de fermentos incrementa la actividad acidificante total y puede desplazar el equilibrio entre producción de ácido láctico y capacidad tampón del medio hacia un pH final más bajo [@Mietton1994]. 
-
-La capacidad tampón de la leche, que depende de su contenido en proteínas, calcio coloidal y fosfatos, actúa como freno sobre el descenso de pH; cuando la actividad acidificante supera esa capacidad tampón, $K$ desciende. La forma de la curva cambia con la dosis: con dosis alta el arranque es más brusco (la fase de latencia es más corta y la transición hacia la caída activa más abrupta); con dosis baja el arranque es más gradual. Solo en la zona central alrededor de $t_i$ las curvas son verdaderamente paralelas [@Mietton1994]. 
-
-Los modelos sigmoidales de cuatro o cinco parámetros describen bien cada curva individualmente una vez ajustada, pero no capturan analíticamente cómo cambia la forma completa de la curva con la dosis; para eso es necesario un modelo con fase de latencia explícita, como el modelo de Baranyi [@Baranyi1994; @Buchanan1997]. **$\nu$**, en cambio, es una característica intrínseca de la cepa: describe cómo distribuye su actividad a lo largo del descenso, independientemente de la escala temporal. Dos lotes del mismo fermento a distinta temperatura tendrán $t_i$ y $V_{max}$ diferentes pero un $\nu$ similar; dos cepas distintas con el mismo $t_i$ y la misma $V_{max}$ pueden tener $\nu$ muy distintos y producir perfiles de textura diferentes, con consecuencias organolépticas que los parámetros básicos no capturan.
-
-![Misma cepa (ν = 0,5), distinto tᵢ por condiciones de proceso. Las dos curvas comparten A, K y ν — la línea de puntos horizontal marca la fracción del descenso completada en tᵢ, idéntica en ambos casos (55,6%). Lo que cambia es tᵢ (adelantado de 10 h a 7 h por mayor temperatura o dosis) y Vmax (aumentada de 0,213 a 0,308 pH/h). La asimetría intrínseca de la cepa es independiente de las condiciones de proceso.](imagenes/07-richards-nu-proceso.png)
+![Efecto de la temperatura con el modelo de Richards cuando ν no cambia (ν = 0,5), con curvas simuladas. Las dos curvas comparten A, K y ν, y la línea de puntos horizontal marca la fracción del descenso completada en tᵢ, idéntica en ambas (55,6 %). Cambian tᵢ (de 10 h a 7 h) y Vmax (de 0,213 a 0,308 pH/h). Es un caso simplificado: en los datos reales ν también varía con la temperatura.](imagenes/07-richards-nu-proceso.png)
 
 El coste de Richards es claro: un parámetro adicional necesita datos adicionales para estimarse de forma estable. Con menos de 10 puntos bien distribuidos entre el arranque, la caída activa y el talón, $\nu$ tiende a ser inestable y el modelo no añade información real sobre la logística o Gompertz. Con datos densos (12 o más puntos con buena cobertura de las tres zonas), Richards puede discriminar comportamientos que los modelos de cuatro parámetros no distinguen.
 
-![Efecto del parámetro ν en el modelo de Richards parametrizado por tiempo de inflexión. Las tres curvas comparten A, K, r y tᵢ = 10 h. Los círculos marcan el punto de inflexión, que siempre ocurre en tᵢ para los tres valores de ν. Lo que cambia es el pH en ese instante — es decir, la fracción del descenso ya completada — y con ello la forma de la curva a cada lado: ν = 0,5 concentra la caída después de tᵢ (55,6% completado); ν = 1,0 es simétrica (50%); ν = 1,5 concentra la caída antes de tᵢ (45,7% completado, arranque rápido).](imagenes/03-mod-richards-nu.png)
+![Efecto del parámetro ν en el modelo de Richards parametrizado por tiempo de inflexión. Las tres curvas comparten A, K, r y tᵢ = 10 h. Los círculos marcan el punto de inflexión, que siempre ocurre en tᵢ para los tres valores de ν. Lo que cambia es el pH en ese instante — es decir, la fracción del descenso ya completada — y con ello la forma de la curva a cada lado: con ν = 0,5 se ha completado más de la mitad del descenso en tᵢ (55,6%); con ν = 1,0 la curva es simétrica (50%); con ν = 1,5 se ha completado menos de la mitad (45,7%) y la cola es más larga.](imagenes/03-mod-richards-nu.png)
 
 
 
-### El modelo de Baranyi
+### El efecto de la dosis: la logística desplazada en el tiempo
 
-Baranyi y Roberts [-@Baranyi1994] desarrollaron en 1994 un modelo para curvas de crecimiento bacteriano que incorpora la fase lag de forma matemáticamente rigurosa. Su comparación con los modelos de Gompertz y un modelo lineal trifásico más simple [@Buchanan1997] mostró que los tres modelos proporcionan ajustes similares con datos densos, pero difieren en robustez cuando los datos son escasos, resultado análogo al que observamos para la acidificación quesera. El concepto central del modelo de Baranyi es el **tiempo fisiológico** $F(t)$: el tiempo que ha experimentado realmente la célula en términos de actividad metabólica, el "trabajo" que las bacterias todavía necesitan hacer antes de entrar en fase exponencial plena.
+Con las siembras habituales en quesería (entre 5·10^6^ y 5·10^7^ células/ml), la dosis de fermento no cambia la velocidad de la acidificación, sino el momento en que se produce: duplicar la dosis adelanta la curva aproximadamente un tiempo de generación bacteriana, y reducirla a la mitad la retrasa otro tanto [@Mietton1994]. En el modelo logístico basta con modificar $t_i$:
 
-Para indicar este *tiempo fisiologico*, el modelo de Baranyi añade un parámetro ($h_0$) que indica este *retraso fisiológico* o *lag* antes de entrar en la fase exponencial. Para estimarlo de forma estable se necesita un número de datos suficiente en la fase de latencia, lo que con el protocolo habitual de medida en quesería (pocas medidas antes de que la acidificación sea detectable) es posible que no se registre adecuadamente. A esta dificultad hay que añadir que las variaciones entre diferentes curvas en la fase de latencia son tan bajas que pueden estar por debajo del nivel de error del pHmetro de producción. En estos casos, $h_0$ puede ser inestable o no identificable. 
+$$t_i(D) = t_{i,ref} - t_g \cdot \log_2\!\left(\frac{D}{D_{ref}}\right)$$
 
-La curva de pH, según este modelo, se expresa como 
+donde $D$ es la dosis, $D_{ref}$ la dosis de referencia, $t_{i,ref}$ el tiempo de inflexión con esa dosis y $t_g$ el tiempo de generación. Los demás parámetros ($A$, $K$ y $r$) no cambian y, por tanto, tampoco $V_{max}$.
 
-$$\text{pH}(t) = K + \frac{A - K}{1 + \exp\!\bigl(r \cdot (F(t) - t_0)\bigr)}$$
+El desplazamiento depende de la temperatura, porque de ella depende $t_g$. En los fermentos mesófilos es de alrededor de 1 h a 32–35 °C, 2 h a 25–28 °C y 4 h a 20–23 °C; en los termófilos, de media hora a 40–45 °C [@Mietton1994].
 
-Con $h_0 = 0$, $F(t) = t$ y la expresión se reduce exactamente a la logística estándar. Con $h_0 > 0$, la curva tiene una zona inicial más plana que se une suavemente a la caída sigmoide.
+![Efecto de la dosis de fermento con el modelo logístico, con curvas simuladas (A = 6,80, K = 5,20, r = 0,75 h⁻¹, tiempo de generación de 1 h). La dosis doble (2X, azul) adelanta la curva 1 h respecto a la de referencia (X, gris) y la mitad de la dosis (X/2, rojo) la retrasa 1 h. Las tres curvas son paralelas y tienen la misma Vmax. Elaboración propia a partir de Mietton et al. (1994).](imagenes/10-dosis-logistica.png)
 
-El cálculo detallado del modelo y la explicación de la estimación de $F(t)$ requiere un desarrollo que va más allá de este documento, pero que se pueden implementar en R sin demasiada dificultad.
+Este planteamiento recoge lo mismo que el modelo de Baranyi, que añade un parámetro ($h_0$) para la fase de latencia. Aplicado al pH, ese modelo es algebraicamente otra logística con la misma $r$ y con $t_i$ retrasado aproximadamente $h_0/r$ horas. Si $t_i$ se ajusta a los datos, $h_0$ y $t_i$ no pueden estimarse por separado, y el quinto parámetro no añade información.
 
-La velocidad máxima de descenso $V_{max}$ es la misma que en la logística:
+El modelo tiene límites. Solo es válido si la dosis no altera las condiciones de inhibición ni de sustrato: con siembras de 10^9^–10^10^ células/ml la curva se hace casi lineal, y por debajo de 10^6^ células/ml la pendiente inicial es menor [@Mietton1994]. Además, en los quesos de cuajada enzimática una dosis mayor da un queso más desuerado y más desmineralizado, con un pH final más bajo [@Mietton1994], de modo que en el queso $K$ sí puede cambiar con la dosis.
 
-$$V_{max} = \frac{r \cdot (A - K)}{4}$$
+## Datos densos y cepas comerciales. Aplicación de tres modelos.
 
-Esto quiere decir que **$V_{max}$ no depende de $h_0$**. La dosis de inoculación, que controla $h_0$, modifica el momento en que ocurre la máxima velocidad pero no su valor. La velocidad intrínseca de la cepa en esas condiciones es independiente de cuántas bacterias se añadieron al inicio.
-
-![Modelo de Baranyi — efecto de la dosis de fermento. Las tres curvas parten del mismo pH inicial (A = 6,80) con los mismos r, K y t₀. La dosis modifica h₀: dosis 2X (rojo, h₀ = 0) equivale a la logística estándar sin fase lag; dosis X (azul, h₀ = 1) tiene una fase de latencia de ~1,3 h; dosis X/2 (verde, h₀ = 3) tiene una fase de latencia de ~3 h. Las tangentes en los puntos de inflexión son paralelas — Vmax es idéntica en las tres curvas.](imagenes/09-baranyi-dosis-v4.png)
-
-El resultado del modelo reproduce exactamente el patrón explicado por B. Mietton [@Mietton1994] en su artículo sobre la transformación quesera, en el que trata con detalle las modificaciones de las curvas de acidificación para diferentes dosis de fermento y diferentes tecnologías. 
-
-Las necesidades prácticas para el ajuste de este modelo son:
-
-- **Mínimo funcional**: al menos 2-3 puntos en la fase plana inicial (antes de que el pH haya bajado más de 0,1-0,2 unidades), más los puntos habituales en caída activa y talón. En total, 8-10 puntos bien distribuidos con cobertura explícita de la zona pre-caída.
-- **Ajuste estable**: 12-15 puntos con al menos 3-4 en la fase plana, 5-6 en la caída activa y 3-4 en el talón.
-- **Estimación fiable de $h_0$ con intervalo de confianza útil**: 15-20 puntos o más, con densidad suficiente en la fase inicial.
-
-El problema específico en quesería es que la fase de latencia ocurre en el intervalo pH 6,8-6,6, donde los cambios son pequeños y difíciles de distinguir del ruido del pHmetro (±0,01-0,02 unidades en un instrumento bien calibrado). Para que esos puntos sean informativos, la precisión del instrumento tiene que ser suficiente para detectar la curvatura en esa zona; algo que no siempre se cumple con pHmetros de laboratorio convencionales tomando medidas manuales cada 30-60 minutos.
-
-He incluido el ajuste al modelo de Baranyi para tener una visión más completa de los cuatro modelos disponibles, pero hay que tener en cuenta que el objetivo buscado en este artículo es encontrar un modelo de aplicación sencilla en condiciones industriales, que explique la mayor parte de la información contenida en la curva de acidificación sin complicar el análisis más de lo necesario.
-
-## Datos densos y cepas comerciales. Aplicación de cuatro modelos.
-
-Utilizando la herramienta [WebPlotDigitizer](https://automeris.io/WebPlotDigitizer), he digitalizado las curvas de pH publicadas por Danisco/IFF en las fichas técnicas de sus cepas MA11 y TA050 para tres temperaturas de trabajo en cada cepa: entre 80 y 90 puntos por curva, hasta 14 horas de proceso. Con esta densidad de datos es posible ajustar los cuatro modelos y comparar su comportamiento mediante AIC.
+Utilizando la herramienta [WebPlotDigitizer](https://automeris.io/WebPlotDigitizer), he digitalizado las curvas de pH de Danisco/IFF para sus cepas MA11 (mesófila) y TA050 (termófila), publicadas por Gaüzère [@Gauzere2012], a tres temperaturas de trabajo en cada cepa y con 80–90 puntos por curva. Con esta densidad de datos es posible ajustar los tres modelos y comparar su comportamiento mediante AIC.
 
 ![Curvas de acidificación de las cepas MA11 y TA050 (Danisco/IFF) a tres temperaturas de trabajo.](imagenes/04-danisco-curvas-raw.png)
 
-He ajustado los cuatro modelos (Gompertz, logística, Richards y Baranyi) a cada combinación de cepa y temperatura, limitando el ajuste a la zona de acidificación activa (t ≤ 14 h). Tanto Richards como Baranyi tienen cinco parámetros frente a los cuatro de Gompertz y logística, por lo que el AIC penaliza su mayor complejidad; las mejoras de ajuste que se observan son reales, no un artefacto del mayor número de parámetros.
+He ajustado los tres modelos (Gompertz, logística y Richards) a cada combinación de cepa y temperatura, limitando el ajuste a la zona de acidificación activa (t ≤ 14 h). Richards tiene cinco parámetros frente a los cuatro de Gompertz y la logística, y el AIC penaliza esa mayor complejidad.
 
 La velocidad máxima de acidificación $V_{max}$ se calculó numéricamente como el máximo de la derivada discreta 
 $$V_{max}=-\frac{dpH}{dt}$$
-sobre una secuencia de 1000 puntos equiespaciados dentro del intervalo de ajuste, aplicada sobre la curva ajustada de cada modelo. Este enfoque, aunque introduce un error de discretización de orden $O(h) ≈ 10⁻³$ unidades de $pH·h⁻¹$, garantiza comparabilidad entre modelos: en Gompertz y Logística el resultado es equivalente a la expresión analítica exacta $(r·(A−K)·e⁻¹$ y $r·(A−K)·4⁻¹$, respectivamente), mientras que para Richards no existe fórmula cerrada simple al depender $V_{max}$ adicionalmente del parámetro $\nu$, y para Baranyi porque el punto de inflexión real no coincide con el parámetro $t_0$ del modelo.
+sobre una secuencia de 1000 puntos equiespaciados dentro del intervalo de ajuste, aplicada sobre la curva ajustada de cada modelo. Este enfoque, aunque introduce un error de discretización de orden $O(h) ≈ 10⁻³$ unidades de $pH·h⁻¹$, garantiza comparabilidad entre modelos: en Gompertz y Logística el resultado es equivalente a la expresión analítica exacta ($r \cdot (A-K)/e$ y $r \cdot (A-K)/4$, respectivamente); en Richards, $V_{max}$ depende además del parámetro $\nu$.
 
 ```{r}
 #| echo: FALSE
@@ -176,15 +152,15 @@ library(dplyr)
 library(readr)
 library(gt)
 
-resultados <- read_csv2("../datos/comparacion_4modelos.csv",
-                        locale = locale(encoding = "ISO-8859-1"),
+resultados <- read_csv2("https://raw.githubusercontent.com/juanriera/queso-biorreactor/main/datos/comparacion_3modelos.csv",
+                        locale = locale(encoding = "ISO-8859-1", decimal_mark = ",", grouping_mark = "."),
                         show_col_types = FALSE)
 
 resultados |>
-  mutate(modelo = factor(modelo, levels = c("Logistica", "Gompertz", "Richards", "Baranyi"))) |>
+  mutate(modelo = factor(modelo, levels = c("Logistica", "Gompertz", "Richards"))) |>
   arrange(modelo, cepa, temperatura) |>
   group_by(modelo) |>
-  mutate(cepa = ifelse(as.character(duplicated(cepa)), "", as.character(cepa))) |>
+  mutate(cepa = if_else(duplicated(cepa), "", recode(cepa, MA = "MA11"))) |>
   ungroup() |>
   select(modelo, cepa, temperatura, K, r, Vmax, nu, R2, AIC, BIC) |>
   gt(groupname_col = "modelo") |>
@@ -221,11 +197,9 @@ resultados |>
 ```
 
 
-![Comparación AIC de los cuatro modelos por cepa y temperatura (datos Danisco/IFF, t ≤ 14 h). Richards supera sistemáticamente a los demás en todos los casos; las diferencias superan las 50 unidades respecto a Gompertz y logística, muy por encima del umbral de 10 que se considera muy significativo. Baranyi, con el mismo número de parámetros que Richards, obtiene resultados similares o ligeramente peores, lo que confirma que la ganancia de ajuste proviene de capturar la asimetría real de la curva (parámetro ν) más que de modelizar la fase de latencia (parámetro h₀).](imagenes/comparacion_modelos.png)
+![Comparación del AIC de los tres modelos por cepa y temperatura (datos Danisco/IFF, t ≤ 14 h). Richards obtiene el AIC más bajo en los seis casos, con diferencias de 23 a 113 unidades respecto a la logística y de 62 a 187 respecto a Gompertz, muy por encima del umbral de 10 que se considera muy significativo.](imagenes/comparacion_modelos.png)
 
-Las diferencias son muy claras. Richards gana en los seis casos. La logística supera a Gompertz en cinco de los seis; la excepción es MA11 a 37°C donde ambos empatan aproximadamente. La mejora de la logística sobre Gompertz se produce con los mismos cuatro parámetros; no hay penalización adicional por complejidad. Es puramente una cuestión de forma.
-
-El comportamiento de Baranyi es especialmente informativo: con los datos de Danisco/IFF, que tienen buena cobertura de la fase inicial, Baranyi ajusta bien pero no supera a Richards de forma consistente. Esto sugiere que en estas curvas la asimetría de la caída activa (capturada por $\nu$ en Richards) aporta más información que la fase de latencia (capturada por $h_0$ en Baranyi). Para datos de producción habitual, donde la fase de latencia tiene pocos puntos, la ventaja de Baranyi sobre la logística sería aún menor. Teniendo en cuenta esto y la dificultad del ajuste del modelo, no considero este modelo en los ejemplos posteriores ni en las recomendaciones de utilización.
+Las diferencias son muy claras. Richards gana en los seis casos. La logística supera a Gompertz en cinco de los seis; la excepción es MA11 a 25 °C, donde Gompertz ajusta algo mejor (14 unidades de AIC). La mejora de la logística sobre Gompertz se produce con los mismos cuatro parámetros; no hay penalización adicional por complejidad. Es puramente una cuestión de forma.
 
 ### Ajustes de los modelos a las curvas de pH
 
@@ -235,9 +209,9 @@ El comportamiento de Baranyi es especialmente informativo: con los datos de Dani
 
 Richards mejora sobre la logística gracias a $\nu$, que captura la asimetría real de cada curva. Los valores ajustados revelan diferencias biológicas sustantivas entre las dos cepas:
 
-**Cepa MA11** — $\nu$ oscila entre 0,36 (a 37°C) y 1,45 (a 25°C). En $t_i$ se ha completado entre el 44% y el 56% del descenso según la temperatura — la curva es relativamente simétrica, lo que explica que la logística la ajuste casi tan bien como Richards. $V_{max}$ es alta: 1,18–1,53 pH/h.
+**Cepa MA11.** $\nu$ vale 0,36 a 25 °C, 1,45 a 32 °C y 1,34 a 37 °C. En $t_i$ se ha completado entre el 46 % y el 58 % del descenso según la temperatura: la curva es relativamente simétrica, lo que explica que la logística la ajuste casi tan bien como Richards. $V_{max}$ es alta, entre 0,43 y 0,56 pH/h, con el máximo a 32 °C: disminuye tanto a 25 °C como a 37 °C, como corresponde a un fermento mesófilo con su óptimo en torno a 30 °C.
 
-**Cepa TA050** — $\nu$ es llamativamente alto: 3,3 a 32°C, llegando a 6,6 a 40°C. En $t_i$ se ha completado apenas el 25–32% del descenso — el fermento tiene una fase de alta actividad inicial que se agota pronto, seguida de una larga cola de inhibición. Es precisamente el perfil que Gompertz no puede describir. $V_{max}$ es baja (0,37–0,71 pH/h) y $K$ es muy sensible a la temperatura, con diferencias de más de 0,5 unidades entre 32°C y 40°C.
+**Cepa TA050.** $\nu$ es llamativamente alto: de 3,3 a 32 °C a 6,5 a 40 °C. En $t_i$ se ha completado apenas el 27–36 % del descenso: el fermento tiene una fase de alta actividad inicial que se agota pronto, seguida de una larga cola de inhibición. Es precisamente el perfil que Gompertz no puede describir. $V_{max}$ es baja (0,14–0,26 pH/h) y $K$ es muy sensible a la temperatura, con una diferencia de más de 0,5 unidades entre 32 °C y 40 °C.
 
 
 ## Qué modelo usar según el contexto
@@ -248,11 +222,11 @@ La elección del modelo debe depender de los datos disponibles y del objetivo de
 
 **Con datos entre 6 y 10 puntos bien distribuidos:** la logística sigue siendo la referencia. En este rango puede intentarse Richards si los puntos cubren bien las tres zonas, pero la ganancia en ajuste raramente justifica la inestabilidad adicional del quinto parámetro.
 
-**Con datos densos (más de 10–12 puntos con buena cobertura de las tres zonas):** Richards es el modelo de referencia. Las diferencias de AIC respecto a la logística son sistemáticamente grandes — superiores a 50 unidades en los datos de Danisco/IFF — y el parámetro $\nu$ aporta información biológica real sobre la estrategia de acidificación de la cepa.
+**Con datos densos (más de 10–12 puntos con buena cobertura de las tres zonas):** Richards es el modelo de referencia. Las diferencias de AIC respecto a la logística son sistemáticamente grandes (de 23 a 113 unidades en los datos de Danisco/IFF) y el parámetro $\nu$ describe la asimetría de la acidificación de la cepa.
 
 **Para control de proceso en planta:** la prioridad no es el ajuste estadístico óptimo sino la robustez operativa. Con 6–8 medidas manuales durante el proceso, la logística con estimación en tiempo real de $K$ y $t_i$ es una herramienta perfectamente práctica. Su valor no está en el AIC, está en que puede permitir extrapolar la curva antes de que termine el proceso y anticipar si el lote va a alcanzar el pH objetivo.
 
-Una advertencia que no debe perderse de vista: **no mezclar parámetros de modelos distintos en la misma comparación**. $K$ es universal entre modelos; $r$ y $V_{max}$ son internos a cada uno y no son comparables directamente entre logística y Gompertz.
+Una advertencia que no debe perderse de vista: **no mezclar parámetros de modelos distintos en la misma comparación**. $K$ y $V_{max}$ tienen el mismo significado en todos, pero sus valores ajustados difieren algo de uno a otro; $r$ es interno a cada modelo y no es comparable entre la logística y Gompertz.
 
 ## De la curva a la decisión: aplicaciones prácticas
 
@@ -276,7 +250,7 @@ La comparación relevante opera en tres niveles:
 
 **$K$** es el criterio primario. Si el nuevo fermento produce una $K$ significativamente distinta a la del fermento de referencia en las mismas condiciones de temperatura y dosis, el queso resultante tendrá un grado de desmineralización diferente y, con él, una textura diferente. Una diferencia de 0,1–0,2 unidades en $K$ es tecnológicamente relevante. Este parámetro es el más difícil de compensar porque depende de las características metabólicas intrínsecas de la cepa.
 
-**$t_i$ y $V_{max}$** determinan si el nuevo fermento es compatible con la planificación del proceso. Un fermento que alcanza su máxima actividad dos horas más tarde que el anterior desincroniza el moldeo con la actividad bacteriana. Estos parámetros son más manejables que $K$: $t_i$ puede desplazarse ajustando la temperatura de cuba o la dosis de inoculación; $V_{max}$ puede modularse dentro de ciertos límites con las mismas palancas. Lo que estas palancas no pueden corregir es $\nu$: la forma intrínseca de la curva es independiente de las condiciones de proceso y es una característica de la cepa.
+**$t_i$ y $V_{max}$** determinan si el nuevo fermento es compatible con la planificación del proceso. Un fermento que alcanza su máxima actividad dos horas más tarde que el anterior desincroniza el moldeo con la actividad bacteriana. Estos parámetros son más manejables que $K$: $t_i$ puede desplazarse ajustando la temperatura de cuba o la dosis de inoculación; $V_{max}$ puede modularse dentro de ciertos límites con la temperatura. Más difícil de corregir es $\nu$, la forma de la curva, que depende sobre todo de la cepa, aunque también varía con la temperatura.
 
 **$\nu$** (si se trabaja con Richards) añade una dimensión adicional: la forma de la transición. Dos cepas con $K$, $t_i$ y $V_{max}$ similares pero ν muy distintos producen dinámicas de desmineralización diferentes porque el tiempo que la cuajada pasa en cada rango de pH no es el mismo. Es un nivel de análisis que solo es accesible con datos suficientemente densos, pero que puede explicar diferencias organolépticas que los parámetros básicos no capturan.
 
@@ -286,9 +260,9 @@ Este mismo enfoque es aplicable al cambio de formato de fermento: de liofilizado
 
 ## Resumen
 
-La curva de acidificación contiene más información de la que habitualmente se extrae. Los modelos sigmoidales con mejor ajuste y utilización más adaptada a las condiciones reales del terreno (logística y Richards) ofrecen una vía rigurosa para convertir esa curva en cuatro o cinco parámetros con significado tecnológico directo: el pH inicial de la leche ($A$), el pH final de la cuajada ($K$), el momento de máxima actividad bacteriana ($t_i$), la intensidad de la acidificación ($V_{max}$) y, cuando los datos lo permiten, la asimetría intrínseca de la cinética ($\nu$).
+La curva de acidificación contiene más información de la que habitualmente se extrae. Los modelos sigmoidales con mejor ajuste y utilización más adaptada a las condiciones reales del terreno (logística y Richards) ofrecen una vía rigurosa para convertir esa curva en cuatro o cinco parámetros con significado tecnológico directo: el pH inicial de la leche ($A$), el pH final de la cuajada ($K$), el momento de máxima actividad bacteriana ($t_i$), la intensidad de la acidificación ($V_{max}$) y, cuando los datos lo permiten, la asimetría de la cinética ($\nu$).
 
-Los cuatro modelos revisados forman una familia de complejidad creciente que responde a una pregunta concreta: ¿cuánta información tenemos? Con datos escasos, la logística es el modelo de referencia para el análisis de acidificación: describe mejor la asimetría real de las cepas lácticas que Gompertz, con la misma parsimonia y sin el sesgo estructural que introduce aplicar a curvas de descenso un modelo concebido para curvas de crecimiento. Con datos densos, Richards supera a los otros tres con diferencias claras de AIC, y el parámetro $\nu$ aporta información biológica que los modelos de cuatro parámetros no pueden capturar. La elección del modelo no es una cuestión de preferencia sino de adecuación a los datos disponibles y a la biología del proceso.
+Los tres modelos revisados forman una familia de complejidad creciente que responde a una pregunta concreta: ¿cuánta información tenemos? Con datos escasos, la logística es el modelo de referencia para el análisis de acidificación: describe mejor la asimetría real de las cepas lácticas que Gompertz, con la misma parsimonia y sin el sesgo estructural que introduce aplicar a curvas de descenso un modelo concebido para curvas de crecimiento. Con datos densos, Richards supera a los otros dos con diferencias claras de AIC, y el parámetro $\nu$ aporta información biológica que los modelos de cuatro parámetros no pueden capturar. La elección del modelo no es una cuestión de preferencia sino de adecuación a los datos disponibles y a la biología del proceso.
 
 Lo que hace valiosos a estos modelos no es la elegancia matemática sino lo que permiten hacer después: registrar una fabricación en cuatro o cinco números, comparar cepas con criterio, detectar anomalías antes de que el lote esté perdido, y planificar el desmoldeo y la entrada en salmuera con algo más que la costumbre como guía. Esas son herramientas de gestión real, aplicables con el material de medida que cualquier quesería tiene disponible.
 
@@ -299,7 +273,11 @@ Lo que hace valiosos a estos modelos no es la elegancia matemática sino lo que 
 
 ---
 
-*Los datos de cepas Danisco/IFF proceden de digitalización de sus fichas técnicas públicas. El código R está disponible. Cualquier comentario técnico o corrección es bienvenido.*
+*Los datos de cepas Danisco/IFF proceden de la digitalización de las curvas publicadas por Gaüzère (2012). El código R está disponible. Cualquier comentario técnico o corrección es bienvenido.*
+
+#### Nota de revisión (diciembre de 2026)
+
+Se han corregido las temperaturas asignadas a las tres curvas de la cepa MA11, que estaban intercambiadas, según la leyenda de la fuente original, y los valores de $V_{max}$ citados en el texto. Se ha retirado el modelo de Baranyi, que aplicado al pH equivale a una logística desplazada, y en su lugar se describe el efecto de la dosis con el modelo logístico.
 
 #### Nota
 
