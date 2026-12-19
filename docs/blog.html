@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-92404dd89b1444827012a9e3a58cda88.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-cc5e3c4564e6a35ead1008eca639be7c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -97,12 +98,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -138,19 +133,18 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">La Talamera</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Buscar"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -189,6 +183,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -200,7 +195,7 @@ window.Quarto = {
         
     <h5 class="quarto-listing-category-title">Categorías</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">Todas <span class="quarto-category-count">(11)</span></div><div class="category" data-category="Y2xpbWE=">clima <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZXN0YWQlQzMlQURzdGljYQ==">estadística <span class="quarto-category-count">(7)</span></div><div class="category" data-category="RXhjZWw=">Excel <span class="quarto-category-count">(3)</span></div><div class="category" data-category="RlA=">FP <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bW9kZWxvcw==">modelos <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bW9kZWxvcyUyMG1hdGVtJUMzJUExdGljb3M=">modelos matemáticos <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cXVlc28=">queso <span class="quarto-category-count">(5)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(8)</span></div></div></div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -228,26 +223,28 @@ window.Quarto = {
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="cXVlc28=" data-listing-date-sort="1777068000000" data-listing-file-modified-sort="1778885324252" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="77" data-listing-word-count-sort="15241">
-<div class="thumbnail"><a href="./posts/2026-04-26_asturias-mancha-quesera/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2026-04-26_asturias-mancha-quesera/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2026-04-26_asturias-mancha-quesera/quesos-asturianos.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2026-04-26_asturias-mancha-quesera/index.html" class="no-external">La producción quesera de Asturias en el contexto español y europeo.</a>
+<a href="./posts/2026-04-26_asturias-mancha-quesera/index.html" class="no-external-icon">La producción quesera de Asturias en el contexto español y europeo.</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cXVlc28='); return false;">queso</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2026-04-26_asturias-mancha-quesera/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2026-04-26_asturias-mancha-quesera/index.html" class="no-external-icon">
 Quesos asturianos tradicionales. Foto: Archivo Tierra Astur
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2026-04-26_asturias-mancha-quesera/index.html" class="no-external">
+<a href="./posts/2026-04-26_asturias-mancha-quesera/index.html" class="no-external-icon">
 <div class="listing-date">
 25 abr 2026
 </div>
@@ -255,14 +252,14 @@ Quesos asturianos tradicionales. Foto: Archivo Tierra Astur
 </div>
 </div>
 <div class="quarto-post image-right" data-index="1" data-categories="cXVlc28lMkNlc3RhZCVDMyVBRHN0aWNhJTJDbW9kZWxvcyUyQ1IlMkNGUA==" data-listing-date-sort="1776808800000" data-listing-file-modified-sort="1776879730981" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2096">
-<div class="thumbnail"><a href="./posts/2026-04-22_curvas-pH-FP/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2026-04-22_curvas-pH-FP/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2026-04-22_curvas-pH-FP/curvas-pH-FP.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2026-04-22_curvas-pH-FP/index.html" class="no-external">Modelizar la curva de acidificación en un caso real</a>
+<a href="./posts/2026-04-22_curvas-pH-FP/index.html" class="no-external-icon">Modelizar la curva de acidificación en un caso real</a>
 </h3>
 <div class="listing-categories">
 
@@ -277,12 +274,14 @@ Quesos asturianos tradicionales. Foto: Archivo Tierra Astur
 <div class="listing-category" onclick="window.quartoListingCategory('RlA='); return false;">FP</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2026-04-22_curvas-pH-FP/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2026-04-22_curvas-pH-FP/index.html" class="no-external-icon">
 Analizamos en este artículo algunos datos de producción obtenidos durante las prácticas del Curso de Especialización en Tecnología y Gestión Quesera, impartido en el Centro…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2026-04-22_curvas-pH-FP/index.html" class="no-external">
+<a href="./posts/2026-04-22_curvas-pH-FP/index.html" class="no-external-icon">
 <div class="listing-date">
 22 abr 2026
 </div>
@@ -290,14 +289,14 @@ Analizamos en este artículo algunos datos de producción obtenidos durante las 
 </div>
 </div>
 <div class="quarto-post image-right" data-index="2" data-categories="cXVlc28lMkNtb2RlbG9zJTIwbWF0ZW0lQzMlQTF0aWNvcyUyQ1I=" data-listing-date-sort="1775858400000" data-listing-file-modified-sort="1777197952557" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="34" data-listing-word-count-sort="6732">
-<div class="thumbnail"><a href="./posts/2026-04-11_curvas-ph/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2026-04-11_curvas-ph/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2026-04-11_curvas-ph/imagenes/linkedin-curvas-pH.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2026-04-11_curvas-ph/index.html" class="no-external">Modelizar la curva de acidificación del queso</a>
+<a href="./posts/2026-04-11_curvas-ph/index.html" class="no-external-icon">Modelizar la curva de acidificación del queso</a>
 </h3>
 <div class="listing-categories">
 
@@ -308,12 +307,14 @@ Analizamos en este artículo algunos datos de producción obtenidos durante las 
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2026-04-11_curvas-ph/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2026-04-11_curvas-ph/index.html" class="no-external-icon">
 Hay un dato que todo quesero registra y pocos analizan con la profundidad que merece: la curva de descenso del pH durante la elaboración. Sin embargo, el perfil de descenso…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2026-04-11_curvas-ph/index.html" class="no-external">
+<a href="./posts/2026-04-11_curvas-ph/index.html" class="no-external-icon">
 <div class="listing-date">
 11 abr 2026
 </div>
@@ -321,14 +322,14 @@ Hay un dato que todo quesero registra y pocos analizan con la profundidad que me
 </div>
 </div>
 <div class="quarto-post image-right" data-index="3" data-categories="ZXN0YWQlQzMlQURzdGljYSUyQ2NsaW1hJTJDUg==" data-listing-date-sort="1775426400000" data-listing-file-modified-sort="1775574708710" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3435">
-<div class="thumbnail"><a href="./posts/2026-04-06_clima-economist/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2026-04-06_clima-economist/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2026-04-06_clima-economist/grafico-media-varianza.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2026-04-06_clima-economist/index.html" class="no-external">Media, varianza y eventos extremos</a>
+<a href="./posts/2026-04-06_clima-economist/index.html" class="no-external-icon">Media, varianza y eventos extremos</a>
 </h3>
 <div class="listing-categories">
 
@@ -339,12 +340,14 @@ Hay un dato que todo quesero registra y pocos analizan con la profundidad que me
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2026-04-06_clima-economist/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2026-04-06_clima-economist/index.html" class="no-external-icon">
 Cuando hablamos del clima, solemos pensar en la temperatura media: “este verano ha sido más cálido que el anterior” o “el invierno ha sido más frío de lo normal”. Pero la…<strong></strong><strong></strong>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2026-04-06_clima-economist/index.html" class="no-external">
+<a href="./posts/2026-04-06_clima-economist/index.html" class="no-external-icon">
 <div class="listing-date">
 6 abr 2026
 </div>
@@ -352,14 +355,14 @@ Cuando hablamos del clima, solemos pensar en la temperatura media: “este veran
 </div>
 </div>
 <div class="quarto-post image-right" data-index="4" data-categories="ZXN0YWQlQzMlQURzdGljYSUyQ1I=" data-listing-date-sort="1775340000000" data-listing-file-modified-sort="1775573955300" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2347">
-<div class="thumbnail"><a href="./posts/2026-04-05_frecuencia-probabilidad/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2026-04-05_frecuencia-probabilidad/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2026-04-05_frecuencia-probabilidad/histograma-normal.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2026-04-05_frecuencia-probabilidad/index.html" class="no-external">De la frecuencia a la probabilidad</a>
+<a href="./posts/2026-04-05_frecuencia-probabilidad/index.html" class="no-external-icon">De la frecuencia a la probabilidad</a>
 </h3>
 <div class="listing-categories">
 
@@ -368,12 +371,14 @@ Cuando hablamos del clima, solemos pensar en la temperatura media: “este veran
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2026-04-05_frecuencia-probabilidad/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2026-04-05_frecuencia-probabilidad/index.html" class="no-external-icon">
 Cuando medimos una variable en un conjunto de muestras — por ejemplo, el extracto seco total de una serie de quesos — obtenemos una colección de valores numéricos. El primer…<strong></strong>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2026-04-05_frecuencia-probabilidad/index.html" class="no-external">
+<a href="./posts/2026-04-05_frecuencia-probabilidad/index.html" class="no-external-icon">
 <div class="listing-date">
 5 abr 2026
 </div>
@@ -381,26 +386,28 @@ Cuando medimos una variable en un conjunto de muestras — por ejemplo, el extra
 </div>
 </div>
 <div class="quarto-post image-right" data-index="5" data-categories="cXVlc28=" data-listing-date-sort="1774393200000" data-listing-file-modified-sort="1775749564351" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="24" data-listing-word-count-sort="4655">
-<div class="thumbnail"><a href="./posts/2026-03-25_gamoneu-azul/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2026-03-25_gamoneu-azul/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2026-03-25_gamoneu-azul/imagenes/_DSC5588-2011-10-23-1749.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2026-03-25_gamoneu-azul/index.html" class="no-external">El Gamonéu, un queso azul</a>
+<a href="./posts/2026-03-25_gamoneu-azul/index.html" class="no-external-icon">El Gamonéu, un queso azul</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cXVlc28='); return false;">queso</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2026-03-25_gamoneu-azul/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2026-03-25_gamoneu-azul/index.html" class="no-external-icon">
 El queso Gamonéu (DOP), elaborado en los concejos asturianos de Cangas de Onís y Onís, se define en su pliego de condiciones como «<strong>queso graso, madurado</strong>, de corteza natural…<strong></strong><strong></strong><sup></sup>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2026-03-25_gamoneu-azul/index.html" class="no-external">
+<a href="./posts/2026-03-25_gamoneu-azul/index.html" class="no-external-icon">
 <div class="listing-date">
 25 mar 2026
 </div>
@@ -408,14 +415,14 @@ El queso Gamonéu (DOP), elaborado en los concejos asturianos de Cangas de Onís
 </div>
 </div>
 <div class="quarto-post image-right" data-index="6" data-categories="ZXN0YWQlQzMlQURzdGljYSUyQ0V4Y2VsJTJDUg==" data-listing-date-sort="1676761200000" data-listing-file-modified-sort="1775736621789" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="826">
-<div class="thumbnail"><a href="./posts/2023-02-19_excel-normal/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2023-02-19_excel-normal/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2023-02-19_excel-normal/excel-norm-11.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-02-19_excel-normal/index.html" class="no-external">La curva de distribución normal en Excel</a>
+<a href="./posts/2023-02-19_excel-normal/index.html" class="no-external-icon">La curva de distribución normal en Excel</a>
 </h3>
 <div class="listing-categories">
 
@@ -426,12 +433,14 @@ El queso Gamonéu (DOP), elaborado en los concejos asturianos de Cangas de Onís
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2023-02-19_excel-normal/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2023-02-19_excel-normal/index.html" class="no-external-icon">
 Hay muchos métodos en internet para hacer el gráfico de la distribución normal con Microsoft Excel. Aquí vamos a utilizar un método sencillo mediante los gráficos de…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-02-19_excel-normal/index.html" class="no-external">
+<a href="./posts/2023-02-19_excel-normal/index.html" class="no-external-icon">
 <div class="listing-date">
 19 feb 2023
 </div>
@@ -439,14 +448,14 @@ Hay muchos métodos en internet para hacer el gráfico de la distribución norma
 </div>
 </div>
 <div class="quarto-post image-right" data-index="7" data-categories="cXVlc28lMkNS" data-listing-date-sort="1675983600000" data-listing-file-modified-sort="1775936804488" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="900">
-<div class="thumbnail"><a href="./posts/2023-02-10-camembert/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2023-02-10-camembert/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2023-02-10-camembert/imagenes/camembert_hfd_ph.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-02-10-camembert/index.html" class="no-external">Gráfico de dispersión multiserie anotado con R</a>
+<a href="./posts/2023-02-10-camembert/index.html" class="no-external-icon">Gráfico de dispersión multiserie anotado con R</a>
 </h3>
 <div class="listing-categories">
 
@@ -455,12 +464,14 @@ Hay muchos métodos en internet para hacer el gráfico de la distribución norma
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2023-02-10-camembert/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2023-02-10-camembert/index.html" class="no-external-icon">
 El gráfico muestra la relación entre el índice de humedad en base al extracto magro (HFD) y el pH en un queso de pasta blanda tipo Camembert, diferenciando los datos según…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-02-10-camembert/index.html" class="no-external">
+<a href="./posts/2023-02-10-camembert/index.html" class="no-external-icon">
 <div class="listing-date">
 10 feb 2023
 </div>
@@ -468,14 +479,14 @@ El gráfico muestra la relación entre el índice de humedad en base al extracto
 </div>
 </div>
 <div class="quarto-post image-right" data-index="8" data-categories="ZXN0YWQlQzMlQURzdGljYSUyQ0V4Y2VsJTJDUg==" data-listing-date-sort="1675292400000" data-listing-file-modified-sort="1775573978815" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3819">
-<div class="thumbnail"><a href="./posts/2023-02-02_excel-xy-pinguinos/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2023-02-02_excel-xy-pinguinos/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2023-02-02_excel-xy-pinguinos/pinguinos2.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-02-02_excel-xy-pinguinos/index.html" class="no-external">Gráficos de dispersión multiserie en Microsoft Excel (parte 2)</a>
+<a href="./posts/2023-02-02_excel-xy-pinguinos/index.html" class="no-external-icon">Gráficos de dispersión multiserie en Microsoft Excel (parte 2)</a>
 </h3>
 <div class="listing-categories">
 
@@ -486,12 +497,14 @@ El gráfico muestra la relación entre el índice de humedad en base al extracto
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2023-02-02_excel-xy-pinguinos/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2023-02-02_excel-xy-pinguinos/index.html" class="no-external-icon">
 En el post anterior hemos visto cómo crear un gráfico de dispersión multiserie a partir de una tabla de datos arreglados, en la que una columna proporciona los criterios…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-02-02_excel-xy-pinguinos/index.html" class="no-external">
+<a href="./posts/2023-02-02_excel-xy-pinguinos/index.html" class="no-external-icon">
 <div class="listing-date">
 2 feb 2023
 </div>
@@ -499,14 +512,14 @@ En el post anterior hemos visto cómo crear un gráfico de dispersión multiseri
 </div>
 </div>
 <div class="quarto-post image-right" data-index="9" data-categories="ZXN0YWQlQzMlQURzdGljYSUyQ1I=" data-listing-date-sort="1674255600000" data-listing-file-modified-sort="1775573900198" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="836">
-<div class="thumbnail"><a href="./posts/2023-01-21_tabla-frec/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2023-01-21_tabla-frec/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="posts\2023-01-21_tabla-frec\2023-01-21.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-01-21_tabla-frec/index.html" class="no-external">Cómo hacer una tabla de frecuencias en R con <code>tidyverse</code></a>
+<a href="./posts/2023-01-21_tabla-frec/index.html" class="no-external-icon">Cómo hacer una tabla de frecuencias en R con <code>tidyverse</code></a>
 </h3>
 <div class="listing-categories">
 
@@ -515,12 +528,14 @@ En el post anterior hemos visto cómo crear un gráfico de dispersión multiseri
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2023-01-21_tabla-frec/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2023-01-21_tabla-frec/index.html" class="no-external-icon">
 Para hacer una tabla de frecuencias, el primer paso es cargar la librería <code>tidyverse</code> y leer los datos en <span class="math inline">\(R\)</span>, en este caso a partir de un archivo <em>CSV</em>.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-01-21_tabla-frec/index.html" class="no-external">
+<a href="./posts/2023-01-21_tabla-frec/index.html" class="no-external-icon">
 <div class="listing-date">
 21 ene 2023
 </div>
@@ -528,14 +543,14 @@ Para hacer una tabla de frecuencias, el primer paso es cargar la librería <code
 </div>
 </div>
 <div class="quarto-post image-right" data-index="10" data-categories="ZXN0YWQlQzMlQURzdGljYSUyQ0V4Y2Vs" data-listing-date-sort="1673650800000" data-listing-file-modified-sort="1677084125000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="824">
-<div class="thumbnail"><a href="./posts/2023-01-14_tabla-frec-excel/index.html" class="no-external">
+<div class="thumbnail"><a href="./posts/2023-01-14_tabla-frec-excel/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2023-01-14_tabla-frec-excel/image-20230121163619049.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-01-14_tabla-frec-excel/index.html" class="no-external">Cómo hacer una tabla de frecuencias en Excel</a>
+<a href="./posts/2023-01-14_tabla-frec-excel/index.html" class="no-external-icon">Cómo hacer una tabla de frecuencias en Excel</a>
 </h3>
 <div class="listing-categories">
 
@@ -544,12 +559,14 @@ Para hacer una tabla de frecuencias, el primer paso es cargar la librería <code
 <div class="listing-category" onclick="window.quartoListingCategory('RXhjZWw='); return false;">Excel</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2023-01-14_tabla-frec-excel/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2023-01-14_tabla-frec-excel/index.html" class="no-external-icon">
 Hay varias formas de preparar una tabla de frecuencia en Excel. Aquí usaremos dos métodos:
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-01-14_tabla-frec-excel/index.html" class="no-external">
+<a href="./posts/2023-01-14_tabla-frec-excel/index.html" class="no-external-icon">
 <div class="listing-date">
 14 ene 2023
 </div>
@@ -637,7 +654,8 @@ Hay varias formas de preparar una tabla de frecuencia en Excel. Aquí usaremos d
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -646,8 +664,69 @@ Hay varias formas de preparar una tabla de frecuencia en Excel. Aquí usaremos d
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -661,6 +740,7 @@ Hay varias formas de preparar una tabla de frecuencia en Excel. Aquí usaremos d
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -823,44 +903,54 @@ Hay varias formas de preparar una tabla de frecuencia en Excel. Aquí usaremos d
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -958,6 +1048,9 @@ Hay varias formas de preparar una tabla de frecuencia en Excel. Aquí usaremos d
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
   </script>
 </div> <!-- /content -->
 
