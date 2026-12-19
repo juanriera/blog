@@ -1,6 +1,6 @@
 ---
-title: "Modelizar la curva de acidificación del queso"
-subtitle: "Qué nos dice el pH cuando aprendemos a escucharlo"
+title: "La curva de acidificación del queso"
+subtitle: "Modelos logístico, de Gompertz y de Richards"
 date: 2026-04-11
 lang: es
 image: "imagenes/linkedin-curvas-pH.jpg"

@@ -25,7 +25,7 @@ Analizamos en este artículo algunos datos de producción obtenidos durante las 
 
 Las prácticas de elaboración de queso en FP de Industrias Alimentarias generan datos reales de proceso, pero con una estructura muy diferente a los datos de laboratorio industrial. Las medidas de pH se toman de forma manual, en los momentos que la dinámica del aula permite: al inicio antes de añadir los fermentos, en los controles periódicos durante la cuba, y en los puntos críticos del proceso (corte de cuajada, inicio de prensado, entrada en salmuera). El resultado es un conjunto de datos con tres características que condicionan el análisis.
 
-Veamos los datos originales; para ello inicializamos las bibliotecas que vamos a necesitar y leemoslos datos:
+Veamos los datos originales; para ello inicializamos las bibliotecas que vamos a necesitar y leemos los datos:
 
 ```{r}
 #| label: tbl-datos-raw

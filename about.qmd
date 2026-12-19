@@ -21,7 +21,9 @@ comments: false
 
 Mi trayectoria profesional suma más de treinta años en el sector alimentario de gran consumo. Durante los últimos nueve estuve al frente de la dirección industrial de la división de queso de Lactalis en España, con responsabilidad sobre las fábricas de marcas tan conocidas como Flor de Esgueva, Gran Capitán, El Ventero y Don Bernardo.
 
-Ya jubilado, me he propuesto transmitir lo que me sea posible de la experiencia y los conocimientos adquiridos en el ejercicio de la profesión. Con ese fin colaboro en proyectos de formación tecnológica en la Formación Profesional y en la Universidad, y publico en este sitio libros y notas sobre tecnología quesera y análisis de datos. Esto me permite seguir estudiando y aprendiendo, mientras practico.
+Ya jubilado, me he propuesto transmitir lo que me sea posible de la experiencia y los conocimientos adquiridos en el ejercicio de la profesión. Con ese fin colaboro en proyectos de formación tecnológica en la Formación Profesional y en la Universidad. 
+
+Publico en este sitio libros y notas sobre tecnología quesera, en particular la de los quesos asturianos, y sobre análisis de datos de producción en la industria alimentaria, utilizando el lenguaje R y la hoja de cálculo.
 
 ## Sobre este sitio
 
