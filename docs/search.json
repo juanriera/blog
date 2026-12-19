@@ -277,7 +277,7 @@
     "href": "about.html#sobre-este-sitio",
     "title": "Juan Riera",
     "section": "Sobre este sitio",
-    "text": "Sobre este sitio\nLos comentarios al cuaderno de notas están habilitados al pie de cada entrada. Se gestionan a través de Giscus, y para comentar es necesario tener una cuenta en GitHub, que es gratuita.\nEl sitio se publica con Quarto y RStudio, y está alojado en GitHub Pages. En la elaboración de gráficos e imágenes utilizo principalmente R, y también otras herramientas libres como Python, Inkscape y GIMP. En la redacción y revisión de textos puedo utilizar Claude (Anthropic)."
+    "text": "Sobre este sitio\nLos comentarios al cuaderno de notas están habilitados al pie de cada entrada. Se gestionan a través de Giscus, y para comentar es necesario tener una cuenta en GitHub, que es gratuita.\nEl sitio se publica con Quarto, y está alojado en GitHub Pages. En la elaboración de gráficos e imágenes utilizo principalmente R, y también otras herramientas libres como Python, Inkscape y GIMP. En la redacción y revisión de textos puedo utilizar Claude (Anthropic)."
   },
   {
     "objectID": "index.html",
