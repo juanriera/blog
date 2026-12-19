@@ -13,13 +13,13 @@ categories:
 
 En el post anterior hemos visto cómo crear un gráfico de dispersión multiserie a partir de una tabla de datos arreglados, en la que una columna proporciona los criterios para la agrupación en clases; para conseguir diferenciar los puntos individuales construíamos dos nuevas columnas en la misma tabla de datos original.
 
-Excel proporciona otro método para añadir columnas modificadas, que parte del [modelo de datos](https://support.microsoft.com/en-us/office/data-models-in-excel-services-c6fec347-5203-4c03-bc35-00910fc10099) incorporado en la hoja de cálculo a partir de la versión 2013.y que se ha refinado y consolidado a partir de la introducción de [Power BI](https://en.wikipedia.org/wiki/Microsoft_Power_BI) y de Excel 2016.
+Excel proporciona otro método para añadir columnas modificadas, que parte del [modelo de datos](https://support.microsoft.com/en-us/office/data-models-in-excel-services-c6fec347-5203-4c03-bc35-00910fc10099) incorporado en la hoja de cálculo a partir de la versión 2013 y que se ha refinado y consolidado a partir de la introducción de [Power BI](https://en.wikipedia.org/wiki/Microsoft_Power_BI) y de Excel 2016.
 
 ## El modelo de datos de Microsoft Excel y Power BI, y los lenguajes M y DAX.
 
 La introducción de Power Pivot y, posteriormente, de Power BI, ha llevado anexa la introducción de dos nuevos **y diferentes** lenguajes de programación para estos entornos, de uso específico en cada herramienta. Estos lenguajes son **M** y **DAX**. Para entender sus diferencias es necesario entender las bases del modelo de datos de Microsoft.
 
-Con el desarrollo de la ciencia de datos en el último decenio, se pusieron de manifiesto nuevas necesidades de consolidación grandes volúmenes de datos de fuentes muy heterogéneas. Esto necesitó el desarrollo de una herramienta diferente de Excel, ya que la utilidad de query original de Microsoft (Microsoft Query) había quedado completamente obsoleta. Esta nueva herramienta fue denominada **Power Pivot**, y está orientada a la consulta, consolidación, limpieza y reelaboración de las tablas de datos; es capaz de interrogar hojas de cálculo, bases de datos, páginas web e incluso páginas de texto o documentos en formatos WORD o PDF, entre otrosutilizando un nuevo lenguaje desarrollado por Microsoft para **PowePivot**, el lenguage **M**.
+Con el desarrollo de la ciencia de datos en el último decenio, se pusieron de manifiesto nuevas necesidades de consolidación de grandes volúmenes de datos de fuentes muy heterogéneas. Esto necesitó el desarrollo de una herramienta diferente de Excel, ya que la utilidad de query original de Microsoft (Microsoft Query) había quedado completamente obsoleta. Esta nueva herramienta fue denominada **Power Pivot**, y está orientada a la consulta, consolidación, limpieza y reelaboración de las tablas de datos; es capaz de interrogar hojas de cálculo, bases de datos, páginas web e incluso páginas de texto o documentos en formatos WORD o PDF, entre otros utilizando un nuevo lenguaje desarrollado por Microsoft para **Power Pivot**, el lenguaje **M**.
 
 Microsoft ha desarrollado también una herramienta de análisis y presentación de la información, Power BI, que utiliza los datos consolidados por Power Pivot. Power BI se desarrolló junto con un nuevo lenguaje de programación llamado **DAX**(Data Analysis Expressions), orientado a la creación de nuevas dimensiones (columnas) o nuevas medidas que faciliten el análisis de las tablas de datos consolidadas.
 
@@ -82,7 +82,7 @@ Excel mantiene esta tabla en memoria sin alterar nuestra tabla original, como po
 
 Hacemos click en `Administrar`para volver a nuestro modelo de datos. Vamos a crear dos nuevas columnas en el el modelo, que como veremos, no afectarán a la tabla original. Para añadir una columna, dentro de Power Pivot, seleccionamos `Menú`\>`Diseñar`\>`Agregar`
 
-La fórmula que vamos a utilizar a continuación es una fórmula en [enguaje DAX](https://learn.microsoft.com/es-es/dax/dax-overview) equivalente a la que hemos utilizado en nuestra hoja de cálculo anteriormente: `=Tabla1[bill_length_mm]+CALCULATE(RAND()/100)`
+La fórmula que vamos a utilizar a continuación es una fórmula en [lenguaje DAX](https://learn.microsoft.com/es-es/dax/dax-overview) equivalente a la que hemos utilizado en nuestra hoja de cálculo anteriormente: `=Tabla1[bill_length_mm]+CALCULATE(RAND()/100)`
 
 Sin embargo, el dataset `pinguinos.csv` tiene una diferencia con respecto al dataset `iris`: hay datos que faltan (celdas en blanco). En las columnas que vamos a calcular, debemos prever esta situación para evitar que la fórmula devuelva un valor erróneo.
 
