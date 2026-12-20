@@ -25,13 +25,13 @@ El argumento se desarrolla a través de cinco pilares convergentes:
 
 1.  El sustrato geológico calizo compartido con el Cabrales, el Picón Bejes-Tresviso y el azul de Valdeón, que ofrece condiciones muy favorables para el desarrollo del moho azul;
 2.  El origen histórico: una práctica quesera de montaña probablemente común a todos ellos, en la que el ahumado era una técnica de conservación;
-3.  El paralelo tecnológico con otros quesos azules sin siembra, como el Bleu de Termignon (Alpes franceses);
+3.  El paralelo tecnológico con otros quesos azules sin siembra, como el Bleu de Termignon (Alpes franceses), el Castelmagno y el Strachitunt (Alpes italianos);
 4.  El mecanismo bioquímico de la maduración, en el que la proteólisis y la lipólisis son procesos internos conducidos por *P. roqueforti* en el interior de la pasta; y
 5.  La presencia del azul en el propio pliego de condiciones.
 
 Se concluye que reconocer el azul como rasgo identitario del Gamonéu no requiere cambiar la tecnología tradicional, y que un ahumado moderado es compatible con su desarrollo.
 
-**Palabras clave:** Gamonéu, queso azul, *Penicillium roqueforti*, Picos de Europa, ahumado, maduración, proteólisis, lipólisis, Bleu de Termignon, DOP.
+**Palabras clave:** Gamonéu, queso azul, *Penicillium roqueforti*, Picos de Europa, ahumado, maduración, proteólisis, lipólisis, Bleu de Termignon, Castelmagno, Strachitunt, DOP.
 
 ## Introducción
 
@@ -144,7 +144,7 @@ El pliego exige que el *Penicillium* proceda de los locales de maduración y pro
 
 Un estudio del IPLA sobre cuatro lotes de Cabrales aporta un dato de interés: *P. roqueforti* y *Geotrichum candidum* dominaban la flora de mohos y levaduras ya desde el día 15, cuando el queso apenas ha llegado a la cueva [@florez_mayo_cabrales_2006]. Es compatible con una presencia anterior del moho, aunque no la demuestra: uno de los dos productores estudiados sembraba la leche con esporas comerciales, y los propios autores describen la entrada del moho en el queso durante la maduración en cueva.
 
-Probablemente coexisten las dos vías, con un peso distinto en cada quesería, y no conocemos estudios que permitan separarlas en el Gamonéu. La cuestión tiene interés práctico, porque la microbiota de los quesos azules es de las más complejas [@mayo_interacciones_2021] y en ella pueden convivir varias especies de *Penicillium*. En el Cabrales se han identificado, además de *P. roqueforti*, otras como *P. chrysogenum* y *P. commune* [@florez_hongos_cabrales_2007; @florez_mayo_cabrales_2006]. Esta última puede producir ácido ciclopiazónico, una micotoxina. Conocer qué especies colonizan el Gamonéu, y en qué momento, ayudaría a favorecer las deseables.
+Hay un precedente normativo: el pliego de la DOP Strachitunt, que tampoco permite la siembra, atribuye el azul a los mohos naturales de la leche y de los locales de maduración [@strachitunt_2016; @strachitunt_2023]. Probablemente coexisten las dos vías, con un peso distinto en cada quesería, y no conocemos estudios que permitan separarlas en el Gamonéu. La cuestión tiene interés práctico, porque la microbiota de los quesos azules es de las más complejas [@mayo_interacciones_2021] y en ella pueden convivir varias especies de *Penicillium*. En el Cabrales se han identificado, además de *P. roqueforti*, otras como *P. chrysogenum* y *P. commune* [@florez_hongos_cabrales_2007; @florez_mayo_cabrales_2006]. Esta última puede producir ácido ciclopiazónico, una micotoxina. Conocer qué especies colonizan el Gamonéu, y en qué momento, ayudaría a favorecer las deseables.
 
 ### Implicaciones para el Gamonéu
 
@@ -191,6 +191,34 @@ Queso Bleu de Termignon
 Queso Gamonéu
 :::
 
+## Dos precedentes italianos con denominación de origen: Castelmagno y Strachitunt
+
+El Bleu de Termignon no es un caso aislado. En los Alpes italianos hay dos quesos con DOP, de leche cruda de vaca (el Castelmagno admite algo de oveja y de cabra), en los que el moho azul tampoco se siembra.
+
+**Castelmagno** (Cuneo, Piamonte). Es el más próximo al Gamonéu. El tratado de Gobbetti, Neviani y Fox sobre los quesos italianos indica que puede considerarse un queso azul duro, de textura compacta y friable [@gobbetti_cheeses_italy_2018, pp. 163--165]. El moho procede del ambiente de elaboración, que contamina el queso de forma natural, y en el interior de la pasta aparece solo en ocasiones. La técnica tradicional no emplea fermentos. La cuajada se corta en trozos, se mantiene de dos a cuatro días bajo el suero, se vuelve a trocear y mezclar, se moldea, se prensa y se sala en seco. Madura en cuevas naturales a 10--12 °C y con una humedad relativa del 85--90 %, condiciones que encajan con las que pide en cueva el pliego del Gamonéu: 12 °C como máximo y 85 % como mínimo [@pliego_gamoneu_2024]. Estos autores no mencionan la perforación, aunque la ficha de la asociación italiana de catadores de queso recoge que el azul puede obtenerse también perforando las piezas a mano [@onaf_castelmagno].
+
+**Strachitunt** (Bérgamo, Lombardía). Se elabora con dos cuajadas, la fría de un ordeño y la caliente del siguiente, que se reúnen en el mismo molde. Su pliego prohíbe añadir mohos a la leche y admite que el azul sea muy limitado, porque depende de los que estén presentes de forma natural [@strachitunt_2016; @strachitunt_2023]. Las bolsas de aire de la pasta, imprescindibles para que el moho se desarrolle, se atribuyen al gas que producen las bacterias lácticas. A diferencia del Gamonéu, se perfora con agujas a partir de los 30 días. El Gorgonzola se elaboró durante decenios con esta misma técnica de las dos pastas: las cuajadas no llegaban a soldarse del todo, y el moho crecía en los huecos que quedaban entre ellas [@gobbetti_cheeses_italy_2018, p. 173]. El despizcado de la cuajada del Gamonéu podría tener un efecto parecido, aunque no conocemos estudios que lo hayan comprobado.
+
+::: {#fig-italianos layout-ncol="2"}
+![Castelmagno. Foto: Marco Plassio, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Castelmagno_(formaggio).jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).](imagenes/castelmagno.jpg){#fig-castelmagno}
+
+![Strachitunt. Foto: Adeleravasio, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stv_montato_2_(2).jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).](imagenes/strachitunt.jpg){#fig-strachitunt}
+
+Dos quesos italianos en los que el moho azul no se siembra. En el Castelmagno de la imagen la pasta es blanca: las vetas aparecen solo en algunas piezas, sobre todo en las más maduras.
+:::
+
+| Característica | Castelmagno | Strachitunt | Gamonéu |
+|------------------|------------------|------------------|------------------|
+| Siembra de mohos | No | Prohibida | Prohibida |
+| Perforación | Posible | Sí, desde los 30 días | No |
+| Azul en el interior | Ocasional | Variable, puede ser muy limitado | Leve, en los bordes |
+| Aberturas de la pasta | Cuajada troceada y mezclada de nuevo | Dos cuajadas y gas de los fermentos | Cuajada despizcada |
+| Ahumado | No se menciona | No se menciona | Sí |
+
+: El azul en dos quesos italianos con DOP y en el Gamonéu. {#tbl-italianos}
+
+Estos quesos no son iguales al Gamonéu: la acidificación de la cuajada, la perforación y el ahumado los separan. Lo que comparten es el origen del azul y su irregularidad. De ellos se deduce que, para tener por azul a un queso, no hace falta que el moho se siembre, que la pasta se perfore ni que las vetas aparezcan con la misma intensidad en todas las piezas.
+
 ## El lugar del azul en el pliego de condiciones
 
 El pliego de condiciones recoge la presencia de *Penicillium* en el Gamonéu y regula cómo debe desarrollarse. En la versión original formaba parte de la definición del producto, con el adjetivo «leves»; en la de 2024 se describe en el apartado de características. Según la solicitud de modificación, el cambio se hizo para evitar repeticiones, no para restar importancia al azul [@modificacion_gamoneu_2024].
@@ -211,7 +239,7 @@ El Gamonéu tradicional es un queso azul. Esta conclusión se apoya en cinco arg
 
 **2. Histórico**: El ahumado original del Gamonéu no era un rasgo diferenciador deliberado sino una técnica de conservación pasiva (protección contra los insectos y contaminantes externos mediante el humo del fuego de cocina de la cabaña) que coexistía con el desarrollo natural del azul. El ahumado en instalaciones específicas es posterior y, cuando es muy intenso, puede dificultar el azul, aunque no lo elimina.
 
-**3. Tecnológico**: El Gamonéu es comparable al Bleu de Termignon: un azul de contaminación espontánea, sin siembra, en el que el *Penicillium* se desarrolla en el interior gracias a las grietas y aberturas de la pasta. La diferencia con el Cabrales es de grado (el Cabrales busca un azul más intenso, a menudo con siembra), no de naturaleza.
+**3. Tecnológico**: El Gamonéu es comparable al Bleu de Termignon: un azul de contaminación espontánea, sin siembra, en el que el *Penicillium* se desarrolla en el interior gracias a las grietas y aberturas de la pasta. El Castelmagno y el Strachitunt, dos DOP italianas en las que el moho tampoco se siembra, muestran que no es un caso único. La diferencia con el Cabrales es de grado (el Cabrales busca un azul más intenso, a menudo con siembra), no de naturaleza.
 
 **4. Bioquímico**: La maduración del Gamonéu se debe principalmente a la actividad enzimática de *P. roqueforti* en el interior de la pasta: proteólisis que transforma la caseína en péptidos y aminoácidos, lipólisis que genera los ácidos grasos precursores de las metilcetonas responsables del aroma [@lopezdiaz_blue_cheese_2023; @gonzalez_llano_gamonedo_1992; @gonzalez_llano_volatiles_1990]. El moho superficial visible en la corteza de cueva contribuye poco a estas transformaciones. Un Gamonéu bien madurado lleva el trabajo del *Penicillium* en el interior de su pasta, aunque la corteza esté casi limpia.
 
