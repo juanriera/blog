@@ -250,7 +250,7 @@ window.Quarto = {
 <figcaption>CSV en el Notepad de Windows</figcaption>
 </figure>
 </div>
-<p>Para leer este archivo, utilizaremos la función <code>read_csv2()</code>que se adapta a este formato usado en Europa (utiizamos la función de <code>tidyverse</code>y no la función <code>read.csv2()</code>de <span class="math inline">\(R\)</span> básico)</p>
+<p>Para leer este archivo, utilizaremos la función <code>read_csv2()</code> que se adapta a este formato usado en Europa (utilizamos la función de <code>tidyverse</code> y no la función <code>read.csv2()</code> de <span class="math inline">\(R\)</span> básico)</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">read_csv2</span>(<span class="st">"camembert.csv"</span>) </span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
@@ -277,7 +277,7 @@ window.Quarto = {
 # ℹ 201 more rows</code></pre>
 </div>
 </div>
-<p>A continuación, agrupamos los valores por intervalos. Para ello usamos la función <code>cut_width()</code> de la librería <code>ggplot2</code>, que nos permite <em>cortar</em> los valores en intervalos, definidos por el parámetro <code>width=</code>; en este caso, damos al intervalo una amplitud de <span class="math inline">\(1\)</span>.</p>
+<p>A continuación, agrupamos los valores por intervalos. Para ello usamos la función <code>cut_width()</code> de la librería <code>ggplot2</code>, que nos permite <em>cortar</em> los valores en intervalos, definidos por el parámetro <code>width=</code>; en este caso, damos al intervalo una amplitud de <span class="math inline">\(1\)</span>. Con esta opción, la función centra los intervalos en los números enteros, por ejemplo <span class="math inline">\((45.5,46.5]\)</span>. Si queremos que los límites sean números enteros, añadimos el parámetro <code>boundary = 45</code>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(est) <span class="sc">|&gt;</span></span>
@@ -324,7 +324,7 @@ window.Quarto = {
 # ℹ 201 more rows</code></pre>
 </div>
 </div>
-<p>Parece que no ha sucedido nada porque en <code>tidyverse</code>necesitamos indicar cómo vamos a utilizar la agrupación. En este caso, queremos <strong>contar</strong> el nímero de veces que aparece cada intervalo, lo que nos dará la <strong>frecuencia</strong> de valores que aparecen en ese intervalo. Para ello, usamos <code>summarize()</code>. Esta función sustituye el dataframe original por un nuevo dataframe con el resultado de la agrupación de <code>est_group</code>, creando además una nueva variable, que llamaremos <span class="math inline">\(frec\)</span> y que cuenta el número de veces que aparece cada valor de intervalo mediante la función <code>n()</code></p>
+<p>Parece que no ha sucedido nada porque en <code>tidyverse</code> necesitamos indicar cómo vamos a utilizar la agrupación. En este caso, queremos <strong>contar</strong> el número de veces que aparece cada intervalo, lo que nos dará la <strong>frecuencia</strong> de valores que aparecen en ese intervalo. Para ello, usamos <code>summarize()</code>. Esta función sustituye el dataframe original por un nuevo dataframe con el resultado de la agrupación de <code>est_group</code>, creando además una nueva variable, que llamaremos <span class="math inline">\(frec\)</span> y que cuenta el número de veces que aparece cada valor de intervalo mediante la función <code>n()</code></p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(est) <span class="sc">|&gt;</span></span>
@@ -346,7 +346,7 @@ window.Quarto = {
 9 (52.5,53.5]     1</code></pre>
 </div>
 </div>
-<p>Ya tenemos nuestra tabla de frecuencias. Sin embargo, tenemos un inconveniente, y es que la agrupación se <em>salta</em> aquellos intervalos que tienen frecuencia <span class="math inline">\(cero\)</span>: no nos apararece el intervalo <span class="math inline">\((50.5,51.5]\)</span> ni el <span class="math inline">\((51.5,52.5]\)</span> porque no hay ningún valor en estos intervalos. Por defecto, al igual que pasa en <em>Excel</em>, los casos inexistentes (con una frecuencia de <span class="math inline">\(cero\)</span>) no aparecen en la tabla de frecuencias. Pero, al contrario que en <em>Excel</em>, en <span class="math inline">\(R\)</span> sí tenemos una forma de decir que queremos que aparezcan, y es <em>rellenar</em> los casos <span class="math inline">\(cero\)</span> con el valor <span class="math inline">\(0\)</span>. Utilizamos para ello la función <code>complete()</code></p>
+<p>Ya tenemos nuestra tabla de frecuencias. Sin embargo, tenemos un inconveniente, y es que la agrupación se <em>salta</em> aquellos intervalos que tienen frecuencia <span class="math inline">\(cero\)</span>: no nos aparece el intervalo <span class="math inline">\((50.5,51.5]\)</span> ni el <span class="math inline">\((51.5,52.5]\)</span> porque no hay ningún valor en estos intervalos. Por defecto, al igual que pasa en <em>Excel</em>, los casos inexistentes (con una frecuencia de <span class="math inline">\(cero\)</span>) no aparecen en la tabla de frecuencias. Para que aparezcan, los <em>rellenamos</em> con el valor <span class="math inline">\(0\)</span> mediante la función <code>complete()</code></p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(est) <span class="sc">|&gt;</span></span>
@@ -436,7 +436,7 @@ window.Quarto = {
 </div>
 <section id="otras-alternativas" class="level2">
 <h2 class="anchored" data-anchor-id="otras-alternativas">Otras alternativas</h2>
-<p>La elección de la función de corte nos permite agrupar los intervalos de forma ligeramente diferente. Si utiizamos como opción <code>cut_interval()</code> en vez de <code>cut_width()</code>, y utilizamos el parámetro <code>n=</code>, definiremos el número de intervalos y no la amplitud. Veamos el efecto en el diagrama de utilizar esta opción con <code>n = 9</code>:</p>
+<p>La elección de la función de corte nos permite agrupar los intervalos de forma ligeramente diferente. Si utilizamos como opción <code>cut_interval()</code> en vez de <code>cut_width()</code>, y utilizamos el parámetro <code>n=</code>, definiremos el número de intervalos y no la amplitud. Veamos el efecto en el diagrama de utilizar esta opción con <code>n = 9</code>:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span></span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(est) <span class="sc">|&gt;</span></span>
@@ -474,7 +474,7 @@ window.Quarto = {
 </div>
 <section id="para-probar" class="level3">
 <h3 class="anchored" data-anchor-id="para-probar">Para probar</h3>
-<p>A partir del último bloque de código, encuentra la forma de obtener e imprimir la tabla de frecuencias que se obtiene con <code>cut_interval()</code></p>
+<p>A partir del último bloque de código, encuentra la forma de obtener e imprimir la tabla de frecuencias que se obtiene con <code>cut_interval()</code>.</p>
 
 
 </section>
