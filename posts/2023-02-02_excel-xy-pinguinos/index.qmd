@@ -17,13 +17,13 @@ Excel proporciona otro método para añadir columnas modificadas, que parte del 
 
 ## El modelo de datos de Microsoft Excel y Power BI, y los lenguajes M y DAX.
 
-La introducción de Power Pivot y, posteriormente, de Power BI, ha llevado anexa la introducción de dos nuevos **y diferentes** lenguajes de programación para estos entornos, de uso específico en cada herramienta. Estos lenguajes son **M** y **DAX**. Para entender sus diferencias es necesario entender las bases del modelo de datos de Microsoft.
+La introducción de Power Query y Power Pivot, y posteriormente de Power BI, ha llevado anexa la introducción de dos nuevos **y diferentes** lenguajes de programación para estos entornos, de uso específico en cada herramienta. Estos lenguajes son **M** y **DAX**. Para entender sus diferencias es necesario entender las bases del modelo de datos de Microsoft.
 
-Con el desarrollo de la ciencia de datos en el último decenio, se pusieron de manifiesto nuevas necesidades de consolidación de grandes volúmenes de datos de fuentes muy heterogéneas. Esto necesitó el desarrollo de una herramienta diferente de Excel, ya que la utilidad de query original de Microsoft (Microsoft Query) había quedado completamente obsoleta. Esta nueva herramienta fue denominada **Power Pivot**, y está orientada a la consulta, consolidación, limpieza y reelaboración de las tablas de datos; es capaz de interrogar hojas de cálculo, bases de datos, páginas web e incluso páginas de texto o documentos en formatos WORD o PDF, entre otros utilizando un nuevo lenguaje desarrollado por Microsoft para **Power Pivot**, el lenguaje **M**.
+Con el desarrollo de la ciencia de datos se pusieron de manifiesto nuevas necesidades de consolidación de grandes volúmenes de datos, de fuentes muy heterogéneas. La utilidad de consulta original de Excel (Microsoft Query) se había quedado obsoleta, y Microsoft desarrolló **Power Query**, orientada a la consulta, consolidación, limpieza y reelaboración de las tablas de datos. Puede leer hojas de cálculo, bases de datos, páginas web y documentos PDF, entre otros, y utiliza su propio lenguaje, **M**.
 
-Microsoft ha desarrollado también una herramienta de análisis y presentación de la información, Power BI, que utiliza los datos consolidados por Power Pivot. Power BI se desarrolló junto con un nuevo lenguaje de programación llamado **DAX**(Data Analysis Expressions), orientado a la creación de nuevas dimensiones (columnas) o nuevas medidas que faciliten el análisis de las tablas de datos consolidadas.
+Los datos ya preparados se cargan en el modelo de datos, que se gestiona con **Power Pivot**. Su lenguaje es **DAX** (*Data Analysis Expressions*), orientado a crear nuevas columnas y medidas que faciliten el análisis. **Power BI**, la herramienta de Microsoft para el análisis y la presentación de la información, incorpora las dos: Power Query con M y el modelo de datos con DAX.
 
-Un esquema muy sencillo de las diferencias entre M y DAX es éste:
+Un esquema muy sencillo de las diferencias entre M y DAX es este:
 
 ![[Fuente de la imagen](https://powerpartners.pro/en/power-query-vs-dax/)](DAX-vs-M-2048x1366.png)
 
@@ -31,9 +31,9 @@ En nuestro ejemplo, vamos a utilizar una función DAX sencilla para calcular las
 
 ## Preparación de los datos
 
-Utilizaré en este ejemplo el [dataset `palmerpenguins`](https://allisonhorst.github.io/palmerpenguins/), preparado por [Allison Horst](https://allisonhorst.github.io/) en GitHub. Lo he guardado como `CSV` desde R, mediante la función básica `write.csv2()`, que genera el `CSV` con el formato español (punto y coma `;` como separador de columnas, coma `,` como separador de decimales), para que se pueda recuperar en Excel en español sin problema. En la exportación, he evitado números de filas, y he reemplazando los `N/A` de R por blancos, que en Excel serán celdas vacías.
+Utilizaré en este ejemplo el [dataset `palmerpenguins`](https://allisonhorst.github.io/palmerpenguins/), preparado por [Allison Horst](https://allisonhorst.github.io/) en GitHub. Lo he guardado como `CSV` desde R, mediante la función básica `write.csv2()`, que genera el `CSV` con el formato español (punto y coma `;` como separador de columnas, coma `,` como separador de decimales), para que se pueda recuperar en Excel en español sin problema. En la exportación, he evitado números de filas, y he reemplazado los `N/A` de R por blancos, que en Excel serán celdas vacías.
 
-```{r warning= FALSE, messages=FALSE}
+```{r warning=FALSE, message=FALSE}
 library(palmerpenguins)
 write.csv2(penguins, "pinguinos.csv", row.names = FALSE, na="")
 
@@ -44,9 +44,9 @@ que en Excel será
 
 ![](2023-02-05_head_tabla.png)
 
-## Cómo hacer un gráfico de dispersión desde el complemento `Power Pivot`de Excel
+## Cómo hacer un gráfico de dispersión desde el complemento `Power Pivot` de Excel
 
-Queremos hacer un gráfico de dispersión de los datos de `flipper_length_cm` (longitud de la aleta en cm) frente a `bill_length_cm` (longitud del pico en cm), agrupado por `species`.
+Queremos hacer un gráfico de dispersión de los datos de `flipper_length_mm` (longitud de la aleta en mm) frente a `bill_length_mm` (longitud del pico en mm), agrupado por `species`.
 
 Para utilizar **Power Pivot** debemos verificar si el complemento está activo en Excel. Si lo está, nos aparecerá en el menú principal.
 
@@ -64,7 +64,7 @@ En el menú principal de Excel debe aparecernos ahora la opción `Power Pivot`.
 
 ![](excel-com-3.png)
 
-A continuación, abrimos el dataset `pinguinos.csv` y lo guardamos como Libro Excel `pinguinos.xlsx` (Power Pivot sólo estará activo si la hoja de cálculo tiene este formato).
+A continuación, abrimos el dataset `pinguinos.csv` y lo guardamos como Libro Excel `pinguinos.xlsx` (Power Pivot solo estará activo si la hoja de cálculo tiene este formato).
 
 Con el cursor dentro de nuestra tabla de datos, seleccionamos `Menú`\> `Power Pivot`\> `Agregar a modelo de datos`.
 
@@ -80,7 +80,7 @@ Excel mantiene esta tabla en memoria sin alterar nuestra tabla original, como po
 
 ![](excel-powerpivot-2.png)
 
-Hacemos click en `Administrar`para volver a nuestro modelo de datos. Vamos a crear dos nuevas columnas en el el modelo, que como veremos, no afectarán a la tabla original. Para añadir una columna, dentro de Power Pivot, seleccionamos `Menú`\>`Diseñar`\>`Agregar`
+Hacemos click en `Administrar` para volver a nuestro modelo de datos. Vamos a crear dos nuevas columnas en el modelo, que como veremos, no afectarán a la tabla original. Para añadir una columna, dentro de Power Pivot, seleccionamos `Menú`\>`Diseñar`\>`Agregar`
 
 La fórmula que vamos a utilizar a continuación es una fórmula en [lenguaje DAX](https://learn.microsoft.com/es-es/dax/dax-overview) equivalente a la que hemos utilizado en nuestra hoja de cálculo anteriormente: `=Tabla1[bill_length_mm]+CALCULATE(RAND()/100)`
 
@@ -94,23 +94,23 @@ Una vez introducidas las fórmulas para las dos nuevas columnas, insertamos una 
 
 ![](excel-powerpivot-5.png)
 
-Construimos nuestro gráfico de dispersión a partir de esta tabla dinámica, igual que hemos hecho en el [post anterior](../2023-01-28_excel-xy/index.qmd), insertando un gráfico de dispersión en blanco e insertando las series manualmente (puedes ver un vídeo demostrativo en [este enlace](https://youtu.be/tD2P5wabb1k)).
+Construimos nuestro gráfico de dispersión a partir de esta tabla dinámica, igual que hemos hecho en el [post anterior](../2023-01-28_excel-xy/index.qmd), insertando un gráfico de dispersión en blanco e insertando las series manualmente (puedes ver el proceso en el [vídeo de la primera parte](https://youtu.be/tD2P5wabb1k), hecho con el dataset `iris`).
 
 En este gráfico, en vez de introducir una leyenda para las series, vamos a utilizar rótulos del color de las series para mostrar cada serie
 
 ![](graf-dispersion-pinguinos-1.png)
 
-También insertaremos dos imágenes que proporcionan información adicional sobre los tres grupos de pinguinos y las medidas del pico; recuperamos estas imágenes del [repositorio del dataset `palmerpenguins`](https://allisonhorst.github.io/palmerpenguins/).
+También insertaremos dos imágenes que proporcionan información adicional sobre los tres grupos de pingüinos y las medidas del pico; recuperamos estas imágenes del [repositorio del dataset `palmerpenguins`](https://allisonhorst.github.io/palmerpenguins/).
 
 ::: {#fig-pinguinos layout-ncol="2"}
 ![Los grupos de pingüinos](lter_penguins.png){#fig-grupos-pinguinos}
 
 ![Medidas del pico](culmen_depth.png){#fig-pico-pinguinos}
 
-Graficos explicativos que insertaremos en nuestro gráfico de dispersión
+Gráficos explicativos que insertaremos en nuestro gráfico de dispersión
 :::
 
-Esta esla primera versión del gráfico con las imágenes insertadas:
+Esta es la primera versión del gráfico con las imágenes insertadas:
 
 ![Comparación de la longitud de la aleta vs la longitud del pico en el dataset [*Palmer Penguins*](https://allisonhorst.github.io/palmerpenguins/)](pinguinos.png)
 
@@ -234,7 +234,7 @@ A continuación he resumido en una tabla comparativa alguna de las ventajas e in
 |                    | -   La exportación del gráfico es muy sencilla (botón derecho), y puede exportarse a cualquier formato (JPG, PNG, BITMAP, SVG)                          |                                                                                                                                                                                                                                     |
 +--------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | **Inconvenientes** | -   La preparación del gráfico a partir de una tabla dinámica es un poco engorrosa, debido a que las tablas dinámicas no ofrecen gráficos de dispersión | -   Para hacer un formato complejo, es necesario conocer bastante en detalle la codificación en R y en `ggplot`                                                                                                                     |
-|                    |                                                                                                                                                         | -   El posicionamiento de las imágenes es más engorroso; hay que detallar las coordenadas de cada imagen. El resultado definitivo sólo se consigue por ensayo y error, al no ser posible la edición visual de la que dispone Excel. |
+|                    |                                                                                                                                                         | -   El posicionamiento de las imágenes es más engorroso; hay que detallar las coordenadas de cada imagen. El resultado definitivo solo se consigue por ensayo y error, al no ser posible la edición visual de la que dispone Excel. |
 |                    | -   Las opciones utilizadas en la configuración no son explícitas, y no resulta fácil encontrar el detalle de cada opción de configuración utilizada.   |                                                                                                                                                                                                                                     |
 +--------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 |                    |                                                                                                                                                         |                                                                                                                                                                                                                                     |

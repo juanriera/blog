@@ -50,19 +50,19 @@ datos_raw |>
 ```
 
 
-La primera característica de los datos es la **densidad baja e irregular**. Los cuatro lotes que vamos a considerar tienen entre 7 y 11 medidas de pH válidas cada uno, pero no distribuidas uniformemente en el tiempo. 
+La primera característica de los datos es la **densidad baja e irregular**. Los cuatro lotes que vamos a considerar tienen entre 7 y 12 medidas de pH válidas cada uno, pero no distribuidas uniformemente en el tiempo. 
 
 - El lote 2 concentra cuatro medidas en un intervalo de apenas una hora (de 2,8 h a 3,8 h desde la inoculación), todas en la zona plana inicial donde el pH todavía no ha caído significativamente, y luego salta directamente a las 5,7 h sin cobertura del tramo de máxima actividad. 
-- El lote 3 tiene cuatro medidas seguidas entre 1,5 h y 2,8 h, también en la fase plana, y después un hueco de casi dos horas hasta el moldeo a las 4,6 h. 
-- El lote 4 presenta dos medidas en los primeros 55 minutos que reflejan la inercia térmica de la leche (un descenso desde 6,68 hasta 6,75 seguido de una recuperación, probablemente por calentamiento de la cuba) y luego un único punto en la fase de prensa antes de los 4,5 h. Esta irregularidad refleja posiblemente el hecho de que en el aula se trabaja con varias tareas simultáneas y que los procesos de corte, desuerado y prensado han tenido prioridad operativa sobre la toma de datos analíticos.
+- El lote 3 tiene cuatro medidas seguidas entre 1,5 h y 2,8 h, también en la fase plana, y después un hueco de casi dos horas hasta el moldeo a las 4,6 h y, sobre todo, otro de cuatro horas entre las 5,1 h y las 9,2 h, justo donde se sitúa el punto de inflexión ($t_i$ ≈ 8,1 h). 
+- El lote 4 presenta dos medidas en los primeros 55 minutos con un descenso de 6,78 a 6,68 seguido de una recuperación hasta 6,75, otras dos a las 2,3 h y 2,8 h, y luego una sola en la fase de prensa, a las 4,5 h. Esta irregularidad refleja posiblemente el hecho de que en el aula se trabaja con varias tareas simultáneas y que los procesos de corte, desuerado y prensado han tenido prioridad operativa sobre la toma de datos analíticos.
 
-La segunda es la **variabilidad entre lotes**. Los pH iniciales oscilan entre 6,78 y 6,83, lo que sugiere leches con calidad de partida similar. Pero las temperaturas de cuba en el momento de inoculación difieren notablemente: el lote 4 registra 27°C al añadir los fermentos y sube a 36°C en los siguientes 50 minutos, mientras que los lotes 2 y 3 arrancan directamente a 32°C. Esa diferencia de arranque térmico afecta al $t_i$ y hace que la comparación directa de velocidades de acidificación entre lotes requiera interpretación cuidadosa.
+La segunda es la **variabilidad entre lotes**. Los pH iniciales oscilan entre 6,78 y 6,83, lo que sugiere leches con calidad de partida similar. De la temperatura de cuba al añadir los fermentos, en cambio, apenas hay datos: el lote 4 registra 27 °C, y 36 °C a los 50 minutos; en los otros tres no se anotó. Como la temperatura de arranque afecta al $t_i$, la comparación directa de velocidades de acidificación entre lotes requiere una interpretación cuidadosa.
 
-La tercera es la **presencia de datos faltantes estructurales**. El lote 1 tiene una fila de cuba sin hora ni pH, que no aporta información al ajuste, y es eliminada en los cálculos. El lote 2 incluye una fila de prensa con hora registrada como medianoche (00:00) — un error de transcripción evidente que produce un tiempo calculado de −8,5 h y debe excluirse. El lote 4 tiene dos filas de prensa consecutivas sin pH, a las 5,75 h y 7,75 h, que dejan un hueco de 5,5 h sin ninguna medida en la fase de caída activa. En todos los lotes, el seguimiento al día siguiente en cámara (en torno a las 25 h) proporciona un punto en el talón, pero con la temperatura ya reducida a 5°C, lo que dificulta determinar si el pH registrado refleja el final de la acidificación activa o una estabilización por frío.
+La tercera es la **presencia de datos faltantes estructurales**. El lote 1 tiene una fila de cuba sin hora ni pH, que no aporta información al ajuste, y es eliminada en los cálculos. El lote 2 incluye una fila de prensa sin pH y con la hora registrada como medianoche (00:00), un error de transcripción evidente que daría un tiempo de −8,5 h; también se elimina. El lote 4 tiene dos filas de prensa consecutivas sin pH, a las 5,75 h y 7,75 h, que dejan un hueco de 5,5 h sin ninguna medida en la fase de caída activa. En todos los lotes, el seguimiento al día siguiente en cámara (en torno a las 25 h) proporciona un punto en el talón, pero con la temperatura ya reducida a 5°C, lo que dificulta determinar si el pH registrado refleja el final de la acidificación activa o una estabilización por frío.
 
 ### Ajuste a los cuatro lotes de fabricación
 
-Para calcular los tiempos de acidificación de cada lote, agrupamos por lotes, y calculamos los tiempos de referencia por diferencia entre cada valor y el valor inicial en cada grupo, después de haber eliminado las filas para las que no hay valores. El punto de partida es el primer control, que es el momento en el que se han añadido los fermentos. `t_ref`es el tiempo de referencia inicial para cada lote, y `hora` es el tiempo transcurrido desde ese momento hasta cada control, expresado en fraccion decimal de hora.
+Para calcular los tiempos de acidificación de cada lote, agrupamos por lotes, y calculamos los tiempos de referencia por diferencia entre cada valor y el valor inicial en cada grupo, después de haber eliminado las filas para las que no hay valores. El punto de partida es el primer control, que es el momento en el que se han añadido los fermentos. `t_ref` es el tiempo de referencia inicial para cada lote, y `hora` es el tiempo transcurrido desde ese momento hasta cada control, expresado en fracción decimal de hora.
 
 ```{r}
 #| label: tbl-datos-ed
@@ -156,7 +156,7 @@ A continuación se resumen los estadísticos clave utilizados para evaluar la ca
 | **¿Qué mide?** | El porcentaje de variabilidad de los datos que el modelo explica. | La pérdida de información y la eficiencia del modelo. |
 | **Interpretación** | Qué tan "cerca" están los puntos reales de la línea trazada. | El equilibrio entre el buen ajuste y la sencillez del modelo. |
 | **Valor ideal** | Lo más cercano a **1** (o 100%). | El valor **más bajo** (el más pequeño o más negativo). |
-| **Uso principal** | Validar la precisión del ajuste en un solo modelo. | Comparar modelos para ver cuál es estadísticamente más robusto. |
+| **Uso principal** | Validar la precisión del ajuste en un solo modelo. | Ver qué modelo equilibra mejor ajuste y sencillez, con los mismos datos. |
 | **Puntos débiles** | Tiende a subir siempre que añadimos parámetros, aunque no sean útiles. | No indica el % de éxito, solo indica qué modelo es preferible. |
 
 #### 2. Definiciones
@@ -167,7 +167,7 @@ El $R^2$ es una medida de la **bondad de ajuste**. Un valor de **0.99** signific
 ##### Criterio de Información de Akaike (AIC)
 El AIC es un estadístico de **selección de modelos**. Su función es penalizar a los modelos que son demasiado complejos (con demasiados parámetros) y premiar a los que son sencillos y ajustan bien. 
 
-**Regla de oro:** Al comparar lotes, aquel con el AIC más bajo (por ejemplo, -49.4 frente a -7.1) es el que presenta un comportamiento más consistente con la teoría matemática del modelo logístico.
+**Importante:** el AIC solo sirve para comparar modelos ajustados a los **mismos datos**. No permite comparar lotes entre sí, porque depende del número de medidas y de los valores de cada lote. Para valorar el ajuste de cada lote se usan el $R^2$ y los residuos.
 
 #### 3. Parámetros de la Curva Logística
 
@@ -176,12 +176,12 @@ En la tabla de resultados se encuentran también estos parámetros fundamentales
 * **$A$ (asíntota superior):** pH inicial de la leche antes de la acidificación intensa.
 * **$K$ (asíntota inferior):** pH final de equilibrio cuando la fermentación se detiene.
 * **$t_i$ (tiempo de inflexión):** Momento exacto (en horas) donde la caída del pH es más rápida. En la curva logística estándar se sitúa en la mitad de la curva (50%)
-* **$r$ (tasa):** Velocidad relativa de caída, la inclinación media de la curva en la sección de descenso (mayor valor $r$ significa mayor inclinación)
+* **$r$ (tasa):** Parámetro que controla la brusquedad del descenso (a mayor $r$, caída más rápida).
 * **$V_{max}$ :** La pendiente máxima de la curva, calculada como $V_{max} = |r \cdot (A - K) / 4|$. Representa la velocidad máxima de acidificación real en unidades de pH/hora.
 
 ### Gráfico de las curvas logísticas ajustadas a los valores reales de los diferentes lotes de fabricación
 
-Una vez calculados los parámetros de cada curva, podemos proceder a dibujarlas, dejando que `ggplot()` se ocupe de dibujar la función logística. Para ello le decimos que utilice la función `nls()`, que es la función de regresión no linear de R. Necesitamos dar unos valores iniciales, que calculamos con los valores extremos del conjunto de curvas. A veces esta estimación de los valores iniciales no es suficientemente buena para hacer converger la función y genera un  error; en ese caso podríamos recurrir a funciones más sofisticadas, como `SSlogis()`, o usar una función más estable que `nls()`, como por ejemplo `nlsLM()` de la librería `minpack.lm`. Como en este caso no es necesario, mantengo el esquema más simple para facilitar su comprensión. Alternativamente, se pueden explorar también estas opciones.
+Una vez calculados los parámetros de cada curva, podemos proceder a dibujarlas, dejando que `ggplot()` se ocupe de dibujar la función logística. Para ello le decimos que utilice la función `nls()`, que es la función de regresión no lineal de R. Necesitamos dar unos valores iniciales, que calculamos con los valores extremos del conjunto de curvas. A veces esta estimación de los valores iniciales no es suficientemente buena para hacer converger la función y genera un  error; en ese caso podríamos recurrir a funciones más sofisticadas, como `SSlogis()`, o usar una función más estable que `nls()`, como por ejemplo `nlsLM()` de la librería `minpack.lm`. Como en este caso no es necesario, mantengo el esquema más simple para facilitar su comprensión. Alternativamente, se pueden explorar también estas opciones.
 
 ```{r}
 #| label: fig-lotesFP1
@@ -193,7 +193,7 @@ Una vez calculados los parámetros de cada curva, podemos proceder a dibujarlas,
 #| message: false
 
 # 1. Definimos la fórmula logística (más fácil de leer)
-formula_logistica <- y ~ K + (A - K) / (1 + exp(-r * (x - ti)))
+formula_logistica <- y ~ K + (A - K) / (1 + exp(r * (x - ti)))
 
 # 2. Buscamos las estimaciones iniciales para nls
 K_ini <- min(resultados$K)
@@ -218,12 +218,12 @@ ggplot(datos, aes(x = hora, y = pH, color = lote)) +
 
 ### Lo que los parámetros dicen del proceso
 
-La elección de la logística como modelo de referencia se apoya en el ajuste estadístico, que en nuestro caso es muy bueno, y la adecuación a la dinámica real de la acidificación láctica y fórmula de $V_{max}$ más sencilla.
+Elijo la logística porque tenemos pocas medidas por lote, no impone una asimetría que los datos no permiten comprobar y su $V_{max}$ se calcula con una fórmula sencilla. El ajuste es muy bueno en los cuatro lotes, aunque en el 3 y el 4 el modelo de Gompertz ajusta algo mejor.
 
 Los resultados de $K$ cuentan la historia del proceso:
 
 - **Lote 1**  $K$ = 4,83: sobreacidificación. El fermento siguió activo más tiempo del previsto y la cuajada llegó a un pH muy bajo para una pasta prensada estándar. En este lote es de esperar una desmineralización excesiva.
-- **Lotes 2 y 4** $K$ = 5,25: acidificación correcta para pasta prensada.
-- **Lote 3** $K$ = 5,49: acidificación incompleta. El fermento no llegó al pH objetivo, posiblemente por temperatura insuficiente o por un problema con el cultivo. Puede haber riesgo de contaminación o de microorganismos no deseados.
+- **Lotes 2 y 4** $K$ = 5,24 y 5,25: acidificación correcta para pasta prensada.
+- **Lote 3** $K$ = 5,49: acidificación incompleta. El fermento no llegó al pH objetivo, posiblemente por temperatura insuficiente o por un problema con el cultivo. La temperatura bajó a 20–24 °C durante el prensado, lo que pudo frenar el fermento. Puede haber riesgo de contaminación o de microorganismos no deseados.
 
 Además de estos resultados, los parámetros del modelo que hemos calculado nos permiten incluir en nuestra tabla de datos de producción los principales indicadores que definen cada curva.  Esto nos permitirá su análisis posterior junto con el resto de indicadores de la producción.
