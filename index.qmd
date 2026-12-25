@@ -24,7 +24,7 @@ about:
 comments: false
 ---
 
-En las cabañas de los pastores del macizo occidental de los Picos de Europa, en las que se elabora el queso de Gamonéu, la *talamera* es la tabla en la que se colocan los útiles de la cocina y también los quesos para que se sequen al humo. Tradicionalmente, terminado el secado, los quesos se llevaban a la cueva para completar su maduración. Donde las cuevas escaseaban, o no reunían las condiciones adecuadas, los quesos maduraban en la talamera de otra cabaña, acondicionada para ello. Había, por tanto, quesos de talamera y quesos de cueva.
+En las cabañas de los pastores del macizo occidental de los Picos de Europa, en las que se elabora el queso de Gamonéu, la *talamera* es la tabla en la que se colocan los útiles de la cocina y también los quesos para que se sequen al humo. Tradicionalmente, terminado el secado, los quesos se llevaban a la cueva para completar su maduración. Donde las cuevas escaseaban, o no reunían las condiciones adecuadas, los quesos maduraban en la talamera de otra cabaña, acondicionada para ello. Había, por tanto, *quesos de talamera* y *quesos de cueva*.
 
 **La Talamera** es el sitio en el que reúno mis publicaciones y notas. Nace de un mismo interés visto desde dos ángulos: el queso como objeto de estudio, y los datos como herramienta para entenderlo mejor. Puedes leer más sobre mí en [esta página](about.qmd).
 
